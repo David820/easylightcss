@@ -1,6 +1,6 @@
 {
   "name": "easylightcss",
-  "version": "1.0.0",
+  "version": "1.1.2",
   "main": "easylight.css",
   "style": "easylight.css",
   "exports": {
