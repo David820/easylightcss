@@ -4,7 +4,8 @@
   "main": "easylight.css",
   "style": "easylight.css",
   "exports": {
-    ".": "./easylight.css"
+    ".": "./easylight.css",
+    "./easylight.css": "./easylight.css"
   },
   "license": "MIT"
 }
