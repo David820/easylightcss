@@ -1,26 +1,24 @@
-
 # easylightcss
 
 Une feuille de style CSS utilitaire, légère et simple à utiliser pour vos projets web.
 
 ## Installation
 
-Téléchargez `easylightcss` dans votre projet :
+Installez `easylightcss` dans votre projet via npm :
 
-Via npm
 ```bash
 npm install easylightcss
 ```
 
 ## Utilisation
 
-Importez `easylightcss` dans votre code. Par exemple avec **Vue.js**, dans `src/main.js` :
+Importez `easylightcss/easylight.css` dans votre code. Par exemple avec **Vue.js**, dans `src/main.js` (ou `src/main.ts`) :
 
 ```javascript
 import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
-import 'easylightcss'
+import 'easylightcss/easylight.css'
 import './style.css'
 
 createApp(App).use(router).mount('#app')
@@ -43,6 +41,5 @@ Voici un exemple de formulaire de contact utilisant les classes de `easylightcss
 > **Note :** la classe `.cta-btn` doit être ajoutée à votre fichier `style.css` pour personnaliser l'apparence du bouton.
 
 ## Licence
-
 
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
