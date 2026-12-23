@@ -2,6 +2,10 @@
 
 A lightweight, easy-to-use utility CSS stylesheet for web projects.
 
+## Documentation
+
+> **Full documentation:** For the complete list of classes, guides, and examples, visit **[easylightcss.com](https://easylightcss.com)**.
+
 ## Installation
 
 Install `easylightcss` in your project with npm:
@@ -12,22 +16,16 @@ npm install easylightcss
 
 ## Usage
 
-Import `easylightcss/easylight.css` in your code. For example with **Vue.js**, in `src/main.js` (or `src/main.ts`):
+Import `easylightcss/easylight.min.css` in your code. For example with **Vue.js**, in `src/main.js` (or `src/main.ts`):
 
 ```javascript
 import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
-import 'easylightcss/easylight.css'
+import 'easylightcss/easylight.min.css'
 import './style.css'
 
 createApp(App).use(router).mount('#app')
-```
-
-You can also use the minified version:
-
-```javascript
-import 'easylightcss/easylight.min.css'
 ```
 
 ## Example
@@ -37,10 +35,10 @@ A simple contact form using `easylightcss` classes:
 ```html
 <form class="brd01 pa1 df fxdc gp1">
   <p>Example</p>
-  <input type="text" class="brd01 pa06">
-  <input type="text" class="brd01 pa06">
-  <textarea class="brd01 pa06"></textarea>
-  <button class="cta-btn pa06 wimax fz1 notalcup ttu">Send</button>
+  <input type="text" class="brd01 pa05">
+  <input type="text" class="brd01 pa05">
+  <textarea class="brd01 pa05"></textarea>
+  <button class="cta-btn pa05 wimax fz1 notallowed ttu">Send</button>
 </form>
 ```
 
@@ -53,7 +51,7 @@ Breakpoints are **desktop-first** (`max-width`). Base classes target large scree
 Order in the CSS: `xl` → `md` → `sm` (`sm` comes last so it takes priority on mobile).
 
 | Prefix | Max-width | Target |
-|---|---:|---|
+| --- | ---: | --- |
 | `xl-` | 1480px | Laptop and below |
 | `md-` | 1080px | Tablet and below |
 | `sm-` | 640px | Mobile and below |
