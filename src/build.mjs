@@ -91,10 +91,9 @@ const utilities = [
 
   // opacity
   ["opc0", "opacity: 0"],
-  ["opc2", "opacity: 0.2"],
-  ["opc4", "opacity: 0.4"],
-  ["opc6", "opacity: 0.6"],
-  ["opc8", "opacity: 0.8"],
+  ["opc25", "opacity: 0.25"],
+  ["opc5", "opacity: 0.5"],
+  ["opc75", "opacity: 0.75"],
   ["opc-max", "opacity: 1"],
 
   // text
@@ -138,7 +137,7 @@ const utilities = [
   ["squircle", "corner-shape: squircle"],
 ];
 
-const spacing = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "3", "4", "5", "6", "8", "10"];
+const spacing = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "25", "3", "35", "4", "5", "6", "8", "10"];
 const spacingVal = {
   "0": "0rem",
   "025": "0.25rem",
@@ -149,7 +148,9 @@ const spacingVal = {
   "15": "1.5rem",
   "175": "1.75rem",
   "2": "2rem",
+  "25": "2.5rem",
   "3": "3rem",
+  "35": "3.5rem",
   "4": "4rem",
   "5": "5rem",
   "6": "6rem",
@@ -184,10 +185,10 @@ for (const k of spacing) {
   paddingRules.push([`pr${k}`, `padding-inline-end: ${v}`]);
 }
 
-const gapVals = ["0", "025", "05", "075", "1", "15", "2", "25", "3", "35", "4", "45", "5", "55", "6"];
+const gapVals = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "25", "3", "35", "4", "45", "5", "55", "6"];
 const gapVal = {
   "0": "0rem", "025": "0.25rem", "05": "0.5rem", "075": "0.75rem", "1": "1rem",
-  "15": "1.5rem", "2": "2rem", "25": "2.5rem", "3": "3rem", "35": "3.5rem",
+  "125": "1.25rem", "15": "1.5rem", "175": "1.75rem", "2": "2rem", "25": "2.5rem", "3": "3rem", "35": "3.5rem",
   "4": "4rem", "45": "4.5rem", "5": "5rem", "55": "5.5rem", "6": "6rem",
 };
 const gapRules = gapVals.map((k) => [`gp${k}`, `gap: ${gapVal[k]}`]);
@@ -226,6 +227,7 @@ const lhRules = [
 ].map(([k, v]) => [k, `line-height: ${v}`]);
 
 const fzRules = [
+  ["fz1", "1rem"], ["fz125", "1.25rem"], ["fz15", "1.5rem"], ["fz075", "0.75rem"],
   ["fz1", "1rem"], ["fz125", "1.25rem"], ["fz15", "1.5rem"], ["fz175", "1.75rem"],
   ["fz2", "2rem"], ["fz225", "2.25rem"], ["fz25", "2.5rem"], ["fz275", "2.75rem"],
   ["fz3", "3rem"], ["fz325", "3.25rem"], ["fz35", "3.5rem"], ["fz375", "3.75rem"],
@@ -253,27 +255,6 @@ for (const n of ["01", "02", "03", "04"]) {
   borderRules.push([`brdr${n}`, `border-inline-end: ${b}`]);
 }
 
-// Compatibility aliases (older published naming / README examples).
-// Compatibility aliases (older published naming / README examples).
-const aliasRules = [
-  ["notalcup", "cursor: not-allowed"],
-  ["nomg", "margin: unset"],
-  ["mg-auto", "margin: auto"],
-  // old padding scale
-  ["pa02", "padding: 0.25rem"], ["py02", "padding-block: 0.25rem"], ["px02", "padding-inline: 0.25rem"],
-  ["pt02", "padding-block-start: 0.25rem"], ["pb02", "padding-block-end: 0.25rem"],
-  ["pl02", "padding-inline-start: 0.25rem"], ["pr02", "padding-inline-end: 0.25rem"],
-  ["pa04", "padding: 0.4rem"], ["py04", "padding-block: 0.4rem"], ["px04", "padding-inline: 0.4rem"],
-  ["pt04", "padding-block-start: 0.4rem"], ["pb04", "padding-block-end: 0.4rem"],
-  ["pl04", "padding-inline-start: 0.4rem"], ["pr04", "padding-inline-end: 0.4rem"],
-  ["pa06", "padding: 0.6rem"], ["py06", "padding-block: 0.6rem"], ["px06", "padding-inline: 0.6rem"],
-  ["pt06", "padding-block-start: 0.6rem"], ["pb06", "padding-block-end: 0.6rem"],
-  ["pl06", "padding-inline-start: 0.6rem"], ["pr06", "padding-inline-end: 0.6rem"],
-  ["pa08", "padding: 0.8rem"], ["py08", "padding-block: 0.8rem"], ["px08", "padding-inline: 0.8rem"],
-  ["pt08", "padding-block-start: 0.8rem"], ["pb08", "padding-block-end: 0.8rem"],
-  ["pl08", "padding-inline-start: 0.8rem"], ["pr08", "padding-inline-end: 0.8rem"],
-];
-
 const allRules = [
   ...utilities,
   ...marginRules,
@@ -286,7 +267,6 @@ const allRules = [
   ...fzRules,
   ...trackingRules,
   ...borderRules,
-  ...aliasRules,
 ];
 
 // Classes that get responsive variants (prefixed sm-/md-/lg-/xl-).

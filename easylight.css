@@ -183,17 +183,14 @@
 .opc0 {
   opacity: 0;
 }
-.opc2 {
-  opacity: 0.2;
+.opc25 {
+  opacity: 0.25;
 }
-.opc4 {
-  opacity: 0.4;
+.opc5 {
+  opacity: 0.5;
 }
-.opc6 {
-  opacity: 0.6;
-}
-.opc8 {
-  opacity: 0.8;
+.opc75 {
+  opacity: 0.75;
 }
 .opc-max {
   opacity: 1;
@@ -474,6 +471,27 @@
 .mr2 {
   margin-inline-end: 2rem;
 }
+.ma25 {
+  margin: 2.5rem;
+}
+.my25 {
+  margin-block: 2.5rem;
+}
+.mx25 {
+  margin-inline: 2.5rem;
+}
+.mt25 {
+  margin-block-start: 2.5rem;
+}
+.mb25 {
+  margin-block-end: 2.5rem;
+}
+.ml25 {
+  margin-inline-start: 2.5rem;
+}
+.mr25 {
+  margin-inline-end: 2.5rem;
+}
 .ma3 {
   margin: 3rem;
 }
@@ -494,6 +512,27 @@
 }
 .mr3 {
   margin-inline-end: 3rem;
+}
+.ma35 {
+  margin: 3.5rem;
+}
+.my35 {
+  margin-block: 3.5rem;
+}
+.mx35 {
+  margin-inline: 3.5rem;
+}
+.mt35 {
+  margin-block-start: 3.5rem;
+}
+.mb35 {
+  margin-block-end: 3.5rem;
+}
+.ml35 {
+  margin-inline-start: 3.5rem;
+}
+.mr35 {
+  margin-inline-end: 3.5rem;
 }
 .ma4 {
   margin: 4rem;
@@ -789,6 +828,27 @@
 .pr2 {
   padding-inline-end: 2rem;
 }
+.pa25 {
+  padding: 2.5rem;
+}
+.py25 {
+  padding-block: 2.5rem;
+}
+.px25 {
+  padding-inline: 2.5rem;
+}
+.pt25 {
+  padding-block-start: 2.5rem;
+}
+.pb25 {
+  padding-block-end: 2.5rem;
+}
+.pl25 {
+  padding-inline-start: 2.5rem;
+}
+.pr25 {
+  padding-inline-end: 2.5rem;
+}
 .pa3 {
   padding: 3rem;
 }
@@ -809,6 +869,27 @@
 }
 .pr3 {
   padding-inline-end: 3rem;
+}
+.pa35 {
+  padding: 3.5rem;
+}
+.py35 {
+  padding-block: 3.5rem;
+}
+.px35 {
+  padding-inline: 3.5rem;
+}
+.pt35 {
+  padding-block-start: 3.5rem;
+}
+.pb35 {
+  padding-block-end: 3.5rem;
+}
+.pl35 {
+  padding-inline-start: 3.5rem;
+}
+.pr35 {
+  padding-inline-end: 3.5rem;
 }
 .pa4 {
   padding: 4rem;
@@ -930,8 +1011,14 @@
 .gp1 {
   gap: 1rem;
 }
+.gp125 {
+  gap: 1.25rem;
+}
 .gp15 {
   gap: 1.5rem;
+}
+.gp175 {
+  gap: 1.75rem;
 }
 .gp2 {
   gap: 2rem;
@@ -1371,6 +1458,18 @@
 .fz15 {
   font-size: 1.5rem;
 }
+.fz075 {
+  font-size: 0.75rem;
+}
+.fz1 {
+  font-size: 1rem;
+}
+.fz125 {
+  font-size: 1.25rem;
+}
+.fz15 {
+  font-size: 1.5rem;
+}
 .fz175 {
   font-size: 1.75rem;
 }
@@ -1556,99 +1655,6 @@
 }
 .brdr04 {
   border-inline-end: solid 0.4rem var(--border-color, var(--bord-color, currentColor));
-}
-.notalcup {
-  cursor: not-allowed;
-}
-.nomg {
-  margin: unset;
-}
-.mg-auto {
-  margin: auto;
-}
-.pa02 {
-  padding: 0.25rem;
-}
-.py02 {
-  padding-block: 0.25rem;
-}
-.px02 {
-  padding-inline: 0.25rem;
-}
-.pt02 {
-  padding-block-start: 0.25rem;
-}
-.pb02 {
-  padding-block-end: 0.25rem;
-}
-.pl02 {
-  padding-inline-start: 0.25rem;
-}
-.pr02 {
-  padding-inline-end: 0.25rem;
-}
-.pa04 {
-  padding: 0.4rem;
-}
-.py04 {
-  padding-block: 0.4rem;
-}
-.px04 {
-  padding-inline: 0.4rem;
-}
-.pt04 {
-  padding-block-start: 0.4rem;
-}
-.pb04 {
-  padding-block-end: 0.4rem;
-}
-.pl04 {
-  padding-inline-start: 0.4rem;
-}
-.pr04 {
-  padding-inline-end: 0.4rem;
-}
-.pa06 {
-  padding: 0.6rem;
-}
-.py06 {
-  padding-block: 0.6rem;
-}
-.px06 {
-  padding-inline: 0.6rem;
-}
-.pt06 {
-  padding-block-start: 0.6rem;
-}
-.pb06 {
-  padding-block-end: 0.6rem;
-}
-.pl06 {
-  padding-inline-start: 0.6rem;
-}
-.pr06 {
-  padding-inline-end: 0.6rem;
-}
-.pa08 {
-  padding: 0.8rem;
-}
-.py08 {
-  padding-block: 0.8rem;
-}
-.px08 {
-  padding-inline: 0.8rem;
-}
-.pt08 {
-  padding-block-start: 0.8rem;
-}
-.pb08 {
-  padding-block-end: 0.8rem;
-}
-.pl08 {
-  padding-inline-start: 0.8rem;
-}
-.pr08 {
-  padding-inline-end: 0.8rem;
 }
 
 @media (max-width: 1480px) {
@@ -2036,6 +2042,27 @@
 .xl-mr2 {
   margin-inline-end: 2rem;
 }
+.xl-ma25 {
+  margin: 2.5rem;
+}
+.xl-my25 {
+  margin-block: 2.5rem;
+}
+.xl-mx25 {
+  margin-inline: 2.5rem;
+}
+.xl-mt25 {
+  margin-block-start: 2.5rem;
+}
+.xl-mb25 {
+  margin-block-end: 2.5rem;
+}
+.xl-ml25 {
+  margin-inline-start: 2.5rem;
+}
+.xl-mr25 {
+  margin-inline-end: 2.5rem;
+}
 .xl-ma3 {
   margin: 3rem;
 }
@@ -2056,6 +2083,27 @@
 }
 .xl-mr3 {
   margin-inline-end: 3rem;
+}
+.xl-ma35 {
+  margin: 3.5rem;
+}
+.xl-my35 {
+  margin-block: 3.5rem;
+}
+.xl-mx35 {
+  margin-inline: 3.5rem;
+}
+.xl-mt35 {
+  margin-block-start: 3.5rem;
+}
+.xl-mb35 {
+  margin-block-end: 3.5rem;
+}
+.xl-ml35 {
+  margin-inline-start: 3.5rem;
+}
+.xl-mr35 {
+  margin-inline-end: 3.5rem;
 }
 .xl-ma4 {
   margin: 4rem;
@@ -2351,6 +2399,27 @@
 .xl-pr2 {
   padding-inline-end: 2rem;
 }
+.xl-pa25 {
+  padding: 2.5rem;
+}
+.xl-py25 {
+  padding-block: 2.5rem;
+}
+.xl-px25 {
+  padding-inline: 2.5rem;
+}
+.xl-pt25 {
+  padding-block-start: 2.5rem;
+}
+.xl-pb25 {
+  padding-block-end: 2.5rem;
+}
+.xl-pl25 {
+  padding-inline-start: 2.5rem;
+}
+.xl-pr25 {
+  padding-inline-end: 2.5rem;
+}
 .xl-pa3 {
   padding: 3rem;
 }
@@ -2371,6 +2440,27 @@
 }
 .xl-pr3 {
   padding-inline-end: 3rem;
+}
+.xl-pa35 {
+  padding: 3.5rem;
+}
+.xl-py35 {
+  padding-block: 3.5rem;
+}
+.xl-px35 {
+  padding-inline: 3.5rem;
+}
+.xl-pt35 {
+  padding-block-start: 3.5rem;
+}
+.xl-pb35 {
+  padding-block-end: 3.5rem;
+}
+.xl-pl35 {
+  padding-inline-start: 3.5rem;
+}
+.xl-pr35 {
+  padding-inline-end: 3.5rem;
 }
 .xl-pa4 {
   padding: 4rem;
@@ -2492,8 +2582,14 @@
 .xl-gp1 {
   gap: 1rem;
 }
+.xl-gp125 {
+  gap: 1.25rem;
+}
 .xl-gp15 {
   gap: 1.5rem;
+}
+.xl-gp175 {
+  gap: 1.75rem;
 }
 .xl-gp2 {
   gap: 2rem;
@@ -2923,6 +3019,18 @@
 }
 .xl-lh2 {
   line-height: 2;
+}
+.xl-fz1 {
+  font-size: 1rem;
+}
+.xl-fz125 {
+  font-size: 1.25rem;
+}
+.xl-fz15 {
+  font-size: 1.5rem;
+}
+.xl-fz075 {
+  font-size: 0.75rem;
 }
 .xl-fz1 {
   font-size: 1rem;
@@ -3374,6 +3482,27 @@
 .md-mr2 {
   margin-inline-end: 2rem;
 }
+.md-ma25 {
+  margin: 2.5rem;
+}
+.md-my25 {
+  margin-block: 2.5rem;
+}
+.md-mx25 {
+  margin-inline: 2.5rem;
+}
+.md-mt25 {
+  margin-block-start: 2.5rem;
+}
+.md-mb25 {
+  margin-block-end: 2.5rem;
+}
+.md-ml25 {
+  margin-inline-start: 2.5rem;
+}
+.md-mr25 {
+  margin-inline-end: 2.5rem;
+}
 .md-ma3 {
   margin: 3rem;
 }
@@ -3394,6 +3523,27 @@
 }
 .md-mr3 {
   margin-inline-end: 3rem;
+}
+.md-ma35 {
+  margin: 3.5rem;
+}
+.md-my35 {
+  margin-block: 3.5rem;
+}
+.md-mx35 {
+  margin-inline: 3.5rem;
+}
+.md-mt35 {
+  margin-block-start: 3.5rem;
+}
+.md-mb35 {
+  margin-block-end: 3.5rem;
+}
+.md-ml35 {
+  margin-inline-start: 3.5rem;
+}
+.md-mr35 {
+  margin-inline-end: 3.5rem;
 }
 .md-ma4 {
   margin: 4rem;
@@ -3689,6 +3839,27 @@
 .md-pr2 {
   padding-inline-end: 2rem;
 }
+.md-pa25 {
+  padding: 2.5rem;
+}
+.md-py25 {
+  padding-block: 2.5rem;
+}
+.md-px25 {
+  padding-inline: 2.5rem;
+}
+.md-pt25 {
+  padding-block-start: 2.5rem;
+}
+.md-pb25 {
+  padding-block-end: 2.5rem;
+}
+.md-pl25 {
+  padding-inline-start: 2.5rem;
+}
+.md-pr25 {
+  padding-inline-end: 2.5rem;
+}
 .md-pa3 {
   padding: 3rem;
 }
@@ -3709,6 +3880,27 @@
 }
 .md-pr3 {
   padding-inline-end: 3rem;
+}
+.md-pa35 {
+  padding: 3.5rem;
+}
+.md-py35 {
+  padding-block: 3.5rem;
+}
+.md-px35 {
+  padding-inline: 3.5rem;
+}
+.md-pt35 {
+  padding-block-start: 3.5rem;
+}
+.md-pb35 {
+  padding-block-end: 3.5rem;
+}
+.md-pl35 {
+  padding-inline-start: 3.5rem;
+}
+.md-pr35 {
+  padding-inline-end: 3.5rem;
 }
 .md-pa4 {
   padding: 4rem;
@@ -3830,8 +4022,14 @@
 .md-gp1 {
   gap: 1rem;
 }
+.md-gp125 {
+  gap: 1.25rem;
+}
 .md-gp15 {
   gap: 1.5rem;
+}
+.md-gp175 {
+  gap: 1.75rem;
 }
 .md-gp2 {
   gap: 2rem;
@@ -4261,6 +4459,18 @@
 }
 .md-lh2 {
   line-height: 2;
+}
+.md-fz1 {
+  font-size: 1rem;
+}
+.md-fz125 {
+  font-size: 1.25rem;
+}
+.md-fz15 {
+  font-size: 1.5rem;
+}
+.md-fz075 {
+  font-size: 0.75rem;
 }
 .md-fz1 {
   font-size: 1rem;
@@ -4712,6 +4922,27 @@
 .sm-mr2 {
   margin-inline-end: 2rem;
 }
+.sm-ma25 {
+  margin: 2.5rem;
+}
+.sm-my25 {
+  margin-block: 2.5rem;
+}
+.sm-mx25 {
+  margin-inline: 2.5rem;
+}
+.sm-mt25 {
+  margin-block-start: 2.5rem;
+}
+.sm-mb25 {
+  margin-block-end: 2.5rem;
+}
+.sm-ml25 {
+  margin-inline-start: 2.5rem;
+}
+.sm-mr25 {
+  margin-inline-end: 2.5rem;
+}
 .sm-ma3 {
   margin: 3rem;
 }
@@ -4732,6 +4963,27 @@
 }
 .sm-mr3 {
   margin-inline-end: 3rem;
+}
+.sm-ma35 {
+  margin: 3.5rem;
+}
+.sm-my35 {
+  margin-block: 3.5rem;
+}
+.sm-mx35 {
+  margin-inline: 3.5rem;
+}
+.sm-mt35 {
+  margin-block-start: 3.5rem;
+}
+.sm-mb35 {
+  margin-block-end: 3.5rem;
+}
+.sm-ml35 {
+  margin-inline-start: 3.5rem;
+}
+.sm-mr35 {
+  margin-inline-end: 3.5rem;
 }
 .sm-ma4 {
   margin: 4rem;
@@ -5027,6 +5279,27 @@
 .sm-pr2 {
   padding-inline-end: 2rem;
 }
+.sm-pa25 {
+  padding: 2.5rem;
+}
+.sm-py25 {
+  padding-block: 2.5rem;
+}
+.sm-px25 {
+  padding-inline: 2.5rem;
+}
+.sm-pt25 {
+  padding-block-start: 2.5rem;
+}
+.sm-pb25 {
+  padding-block-end: 2.5rem;
+}
+.sm-pl25 {
+  padding-inline-start: 2.5rem;
+}
+.sm-pr25 {
+  padding-inline-end: 2.5rem;
+}
 .sm-pa3 {
   padding: 3rem;
 }
@@ -5047,6 +5320,27 @@
 }
 .sm-pr3 {
   padding-inline-end: 3rem;
+}
+.sm-pa35 {
+  padding: 3.5rem;
+}
+.sm-py35 {
+  padding-block: 3.5rem;
+}
+.sm-px35 {
+  padding-inline: 3.5rem;
+}
+.sm-pt35 {
+  padding-block-start: 3.5rem;
+}
+.sm-pb35 {
+  padding-block-end: 3.5rem;
+}
+.sm-pl35 {
+  padding-inline-start: 3.5rem;
+}
+.sm-pr35 {
+  padding-inline-end: 3.5rem;
 }
 .sm-pa4 {
   padding: 4rem;
@@ -5168,8 +5462,14 @@
 .sm-gp1 {
   gap: 1rem;
 }
+.sm-gp125 {
+  gap: 1.25rem;
+}
 .sm-gp15 {
   gap: 1.5rem;
+}
+.sm-gp175 {
+  gap: 1.75rem;
 }
 .sm-gp2 {
   gap: 2rem;
@@ -5599,6 +5899,18 @@
 }
 .sm-lh2 {
   line-height: 2;
+}
+.sm-fz1 {
+  font-size: 1rem;
+}
+.sm-fz125 {
+  font-size: 1.25rem;
+}
+.sm-fz15 {
+  font-size: 1.5rem;
+}
+.sm-fz075 {
+  font-size: 0.75rem;
 }
 .sm-fz1 {
   font-size: 1rem;
