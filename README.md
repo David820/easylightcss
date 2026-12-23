@@ -1,18 +1,18 @@
 # easylightcss
 
-Une feuille de style CSS utilitaire, légère et simple à utiliser pour vos projets web.
+A lightweight, easy-to-use utility CSS stylesheet for web projects.
 
 ## Installation
 
-Installez `easylightcss` dans votre projet via npm :
+Install `easylightcss` in your project with npm:
 
 ```bash
 npm install easylightcss
 ```
 
-## Utilisation
+## Usage
 
-Importez `easylightcss/easylight.css` dans votre code. Par exemple avec **Vue.js**, dans `src/main.js` (ou `src/main.ts`) :
+Import `easylightcss/easylight.css` in your code. For example with **Vue.js**, in `src/main.js` (or `src/main.ts`):
 
 ```javascript
 import { createApp } from 'vue'
@@ -24,22 +24,59 @@ import './style.css'
 createApp(App).use(router).mount('#app')
 ```
 
-## Exemple
+You can also use the minified version:
 
-Voici un exemple de formulaire de contact utilisant les classes de `easylightcss` :
+```javascript
+import 'easylightcss/easylight.min.css'
+```
+
+## Example
+
+A simple contact form using `easylightcss` classes:
 
 ```html
 <form class="brd01 pa1 df fxdc gp1">
-  <p>Exemple</p>
+  <p>Example</p>
   <input type="text" class="brd01 pa06">
   <input type="text" class="brd01 pa06">
   <textarea class="brd01 pa06"></textarea>
-  <button class="cta-btn pa06 wimax fz1 notalcup ttu">Envoyer</button>
+  <button class="cta-btn pa06 wimax fz1 notalcup ttu">Send</button>
 </form>
 ```
 
-> **Note :** la classe `.cta-btn` doit être ajoutée à votre fichier `style.css` pour personnaliser l'apparence du bouton.
+> **Note:** The `.cta-btn` class is not provided by `easylightcss`. Add it to your own `style.css` to customize the button appearance.
 
-## Licence
+## Responsive breakpoints
 
-Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
+Breakpoints are **desktop-first** (`max-width`). Base classes target large screens, and prefixed classes override them below a given width.
+
+Order in the CSS: `xl` → `md` → `sm` (`sm` comes last so it takes priority on mobile).
+
+| Prefix | Max-width | Target |
+|---|---:|---|
+| `xl-` | 1480px | Laptop and below |
+| `md-` | 1080px | Tablet and below |
+| `sm-` | 640px | Mobile and below |
+
+Example:
+
+```html
+<div class="df row sm-fxdc gp2 sm-gp1">
+  <div class="wipr50 sm-wipr100">A</div>
+  <div class="wipr50 sm-wipr100">B</div>
+</div>
+```
+
+## Development
+
+`easylight.css` is a generated file (do not edit it by hand).
+
+```bash
+npm run build
+```
+
+The source is in `src/build.mjs` (a Node script with no dependencies). The build generates both `easylight.css` and `easylight.min.css`.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
