@@ -1,7 +1,7 @@
 /* easylightcss - generated file. Edit src/build.mjs, then run: npm run build */
 
 .fwba {
-  text-wrap: balance;
+  flex-wrap: balance;
 }
 .break-all {
   word-break: break-all;
@@ -29,6 +29,9 @@
 }
 .notallowed {
   cursor: not-allowed;
+}
+.grab {
+  cursor: grab;
 }
 .top {
   inset-block-start: 0;
@@ -105,11 +108,14 @@
 .fgr1 {
   flex-grow: 1;
 }
-.fsh0 {
-  flex-shrink: 0;
+.nofgr {
+  flex-grow: 0;
 }
 .fsh1 {
   flex-shrink: 1;
+}
+.nofsh {
+  flex-shrink: 0;
 }
 .jcc {
   justify-content: center;
@@ -148,7 +154,7 @@
   flex: 1;
 }
 .noflx {
-  flex: 0;
+  flex: none;
 }
 .aic {
   align-items: center;
@@ -257,6 +263,15 @@
 }
 .nobra {
   border-radius: unset;
+}
+.bra1 {
+  border-radius: 1rem;
+}
+.bra15 {
+  border-radius: 1.5rem;
+}
+.bra2 {
+  border-radius: 2rem;
 }
 .bra4 {
   border-radius: 4px;
@@ -1727,9 +1742,6 @@
 .xl-fgr1 {
   flex-grow: 1;
 }
-.xl-fsh0 {
-  flex-shrink: 0;
-}
 .xl-fsh1 {
   flex-shrink: 1;
 }
@@ -1770,7 +1782,7 @@
   flex: 1;
 }
 .xl-noflx {
-  flex: 0;
+  flex: none;
 }
 .xl-aic {
   align-items: center;
@@ -3167,9 +3179,6 @@
 .md-fgr1 {
   flex-grow: 1;
 }
-.md-fsh0 {
-  flex-shrink: 0;
-}
 .md-fsh1 {
   flex-shrink: 1;
 }
@@ -3210,7 +3219,7 @@
   flex: 1;
 }
 .md-noflx {
-  flex: 0;
+  flex: none;
 }
 .md-aic {
   align-items: center;
@@ -4537,7 +4546,7 @@
 }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
 .sm-str {
   width: 100%; height: 100%;
 }
@@ -4607,9 +4616,6 @@
 .sm-fgr1 {
   flex-grow: 1;
 }
-.sm-fsh0 {
-  flex-shrink: 0;
-}
 .sm-fsh1 {
   flex-shrink: 1;
 }
@@ -4650,7 +4656,7 @@
   flex: 1;
 }
 .sm-noflx {
-  flex: 0;
+  flex: none;
 }
 .sm-aic {
   align-items: center;
