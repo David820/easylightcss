@@ -9,14 +9,14 @@ const outFile = join(root, "easylight.css");
 const breakpoints = {
   xl: 1480, // laptop and below
   md: 1080, // tablet and below
-  sm: 640,  // mobile and below
+  sm: 720,  // mobile and below
 };
 const mediaQuery = (px) => `(max-width: ${px}px)`;
 
 // [className, declarations]
 const utilities = [
   // text / misc
-  ["fwba", "text-wrap: balance"],
+  ["fwba", "flex-wrap: balance"],
   ["break-all", "word-break: break-all"],
   ["str", "width: 100%; height: 100%"],
   ["nopoev", "pointer-events: none"],
@@ -26,6 +26,7 @@ const utilities = [
   ["cup", "cursor: pointer"],
   ["nocup", "cursor: none"],
   ["notallowed", "cursor: not-allowed"],
+  ["grab", "cursor: grab"],
 
   // inset
   ["top", "inset-block-start: 0"],
@@ -61,8 +62,9 @@ const utilities = [
   ["rowrev", "flex-direction: row-reverse"],
   ["fxwp", "flex-wrap: wrap"],
   ["fgr1", "flex-grow: 1"],
-  ["fsh0", "flex-shrink: 0"],
+  ["nofgr", "flex-grow: 0"],
   ["fsh1", "flex-shrink: 1"],
+  ["nofsh", "flex-shrink: 0"],
   ["jcc", "justify-content: center"],
   ["jcfs", "justify-content: flex-start"],
   ["jcfe", "justify-content: flex-end"],
@@ -75,7 +77,7 @@ const utilities = [
   ["asfs", "align-self: start"],
   ["asfe", "align-self: flex-end"],
   ["flx1", "flex: 1"],
-  ["noflx", "flex: 0"],
+  ["noflx", "flex: none"],
   ["aic", "align-items: center"],
   ["aifs", "align-items: flex-start"],
   ["aife", "align-items: flex-end"],
@@ -128,6 +130,9 @@ const utilities = [
   ["nobra", "border-radius: unset"],
 
   // radius
+  ["bra1", "border-radius: 1rem"],
+  ["bra15", "border-radius: 1.5rem"],
+  ["bra2", "border-radius: 2rem"],
   ["bra4", "border-radius: 4px"],
   ["bra8", "border-radius: 8px"],
   ["bra16", "border-radius: 16px"],
