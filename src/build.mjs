@@ -52,6 +52,8 @@ const utilities = [
   ["gtc2", "grid-template-columns: repeat(2, 1fr)"],
   ["gtc3", "grid-template-columns: repeat(3, 1fr)"],
   ["gtc4", "grid-template-columns: repeat(4, 1fr)"],
+  ["gtc5", "grid-template-columns: repeat(5, 1fr)"],
+  ["gtc6", "grid-template-columns: repeat(6, 1fr)"],
 
   // place / align / justify
   ["pic", "place-items: center"],
@@ -74,7 +76,7 @@ const utilities = [
   ["jsfs", "justify-self: flex-start"],
   ["jsfe", "justify-self: flex-end"],
   ["asc", "align-self: center"],
-  ["asfs", "align-self: start"],
+  ["asfs", "align-self: flex-start"],
   ["asfe", "align-self: flex-end"],
   ["flx1", "flex: 1"],
   ["noflx", "flex: none"],
@@ -96,7 +98,7 @@ const utilities = [
   ["opc25", "opacity: 0.25"],
   ["opc5", "opacity: 0.5"],
   ["opc75", "opacity: 0.75"],
-  ["opc-max", "opacity: 1"],
+  ["opc1", "opacity: 1"],
 
   // text
   ["tac", "text-align: center"],
@@ -104,13 +106,11 @@ const utilities = [
   ["tar", "text-align: right"],
   ["ttc", "text-transform: capitalize"],
   ["ttu", "text-transform: uppercase"],
-  ["nott", "text-transform: unset"],
 
   // aspect ratio
   ["asra11", "aspect-ratio: 1/1"],
   ["asra23", "aspect-ratio: 2/3"],
   ["asra169", "aspect-ratio: 16/9"],
-  ["noasra", "aspect-ratio: unset"],
 
   // sizing helpers
   ["wimax", "width: max-content"],
@@ -121,15 +121,8 @@ const utilities = [
   ["ofya", "overflow-y: auto"],
   ["ofxa", "overflow-x: auto"],
 
-  // resets
-  ["nogp", "gap: unset"],
-  ["noma", "margin: unset"],
-  ["nopa", "padding: unset"],
-  ["nobg", "background: unset"],
-  ["nobrd", "border: unset"],
-  ["nobra", "border-radius: unset"],
-
   // radius
+  ["bra05", "border-radius: 0.5rem"],
   ["bra1", "border-radius: 1rem"],
   ["bra15", "border-radius: 1.5rem"],
   ["bra2", "border-radius: 2rem"],
@@ -140,6 +133,9 @@ const utilities = [
 
   // misc
   ["squircle", "corner-shape: squircle"],
+  ["bevel", "corner-shape: bevel"],
+  ["scoop", "corner-shape: scoop"],
+  ["notch", "corner-shape: notch"],
 ];
 
 const spacing = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "25", "3", "35", "4", "5", "6", "8", "10"];
@@ -217,11 +213,11 @@ const dvhRules = [];
 for (const n of dvhVals) {
   dvhRules.push([`dvh${n}`, `height: ${n}dvh`]);
   if (n === 100) {
-    dvhRules.push(["min-dvh100", "min-height: 100dvh"]);
-    dvhRules.push(["max-dvh100", "max-height: 100dvh"]);
+    dvhRules.push(["mindvh100", "min-height: 100dvh"]);
+    dvhRules.push(["maxdvh100", "max-height: 100dvh"]);
   } else {
     dvhRules.push([`mindvh${n}`, `min-height: ${n}dvh`]);
-    dvhRules.push([`mxdvh${n}`, `max-height: ${n}dvh`]);
+    dvhRules.push([`maxdvh${n}`, `max-height: ${n}dvh`]);
   }
 }
 
@@ -232,8 +228,7 @@ const lhRules = [
 ].map(([k, v]) => [k, `line-height: ${v}`]);
 
 const fzRules = [
-  ["fz1", "1rem"], ["fz125", "1.25rem"], ["fz15", "1.5rem"], ["fz075", "0.75rem"],
-  ["fz1", "1rem"], ["fz125", "1.25rem"], ["fz15", "1.5rem"], ["fz175", "1.75rem"],
+  ["fz075", "0.75rem"], ["fz1", "1rem"], ["fz125", "1.25rem"], ["fz15", "1.5rem"], ["fz175", "1.75rem"],
   ["fz2", "2rem"], ["fz225", "2.25rem"], ["fz25", "2.5rem"], ["fz275", "2.75rem"],
   ["fz3", "3rem"], ["fz325", "3.25rem"], ["fz35", "3.5rem"], ["fz375", "3.75rem"],
   ["fz4", "4rem"], ["fz425", "4.25rem"], ["fz45", "4.5rem"], ["fz475", "4.75rem"],
@@ -250,7 +245,7 @@ for (let i = 1; i <= 8; i++) {
 const borderRules = [];
 for (const n of ["01", "02", "03", "04"]) {
   const w = { "01": "0.1rem", "02": "0.2rem", "03": "0.3rem", "04": "0.4rem" }[n];
-  const b = `solid ${w} var(--border-color, var(--bord-color, currentColor))`;
+  const b = `solid ${w} var(--border-color)`;
   borderRules.push([`brd${n}`, `border: ${b}`]);
   borderRules.push([`brdy${n}`, `border-block: ${b}`]);
   borderRules.push([`brdx${n}`, `border-inline: ${b}`]);
@@ -259,6 +254,22 @@ for (const n of ["01", "02", "03", "04"]) {
   borderRules.push([`brdl${n}`, `border-inline-start: ${b}`]);
   borderRules.push([`brdr${n}`, `border-inline-end: ${b}`]);
 }
+
+// Resets are emitted last so they win at equal specificity over any value-setting utility.
+const resetRules = [
+  ["nott", "text-transform: unset"],
+  ["noasra", "aspect-ratio: unset"],
+  ["nogp", "gap: unset"],
+  ["noma", "margin: unset"],
+  ["nomx", "margin-inline: unset"],
+  ["nomy", "margin-block: unset"],
+  ["nopa", "padding: unset"],
+  ["nopx", "padding-inline: unset"],
+  ["nopy", "padding-block: unset"],
+  ["nobg", "background: unset"],
+  ["nobrd", "border: unset"],
+  ["nobra", "border-radius: unset"],
+];
 
 const allRules = [
   ...utilities,
@@ -272,25 +283,28 @@ const allRules = [
   ...fzRules,
   ...trackingRules,
   ...borderRules,
+  ...resetRules,
 ];
 
-// Classes that get responsive variants (prefixed sm-/md-/lg-/xl-).
+// Classes that get responsive variants (prefixed sm-/md-/xl-).
 // Keep it focused: layout, spacing, sizing, text alignment/size, overflow, position, visibility.
 const responsiveNames = new Set([
   // display/layout
-  "df","db","dg","dn","di","gtc1","gtc2","gtc3","gtc4",
-  "fxdc","fxcr","row","rowrev","fxwp","fgr1","fsh0","fsh1",
-  "jcc","jcfs","jcfe","jcsb","jcse","jsc","jsfs","jsfe",
-  "asc","asfs","asfe","flx1","noflx","aic","aifs","aife","aib","ais",
-  "pic","pis","ofh","ofya","ofxa","nogp",
+  "df", "db", "dg", "dn", "di", "gtc1", "gtc2", "gtc3", "gtc4", "gtc5", "gtc6",
+  "fxdc", "fxcr", "row", "rowrev", "fxwp", "nofgr", "fgr1", "nofsh", "fsh1",
+  "jcc", "jcfs", "jcfe", "jcsb", "jcse", "jsc", "jsfs", "jsfe",
+  "asc", "asfs", "asfe", "flx1", "noflx", "aic", "aifs", "aife", "aib", "ais",
+  "pic", "pis", "ofh", "ofya", "ofxa",
   // position
-  "por","poa","pof","poa-center","pof-center","top","bottom","right","left","ins0",
+  "por", "poa", "pof", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
   // text
-  "tac","tal","tar","ttc","ttu","nott",
+  "tac", "tal", "tar", "ttc", "ttu",
   // sizing
-  "wimax","hemax","str","wipr20","wipr25","wipr33","wipr50","wipr66","wipr75","wipr80","wipr90","wipr100",
+  "wimax", "hemax", "str", "wipr20", "wipr25", "wipr33", "wipr50", "wipr66", "wipr75", "wipr80", "wipr90", "wipr100",
   // misc useful
-  "noma","nopa","mx-auto","my-auto","ma-auto",
+  "mx-auto", "my-auto", "ma-auto",
+  // resets (all unset rules)
+  "nott", "noasra", "nogp", "noma", "nomx", "nomy", "nopa", "nopx", "nopy", "nobg", "nobrd", "nobra",
 ]);
 
 // also make all spacing, gap, size, dvh, font-size, line-height responsive

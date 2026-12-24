@@ -54,7 +54,7 @@ Order in the CSS: `xl` → `md` → `sm` (`sm` comes last so it takes priority o
 | --- | ---: | --- |
 | `xl-` | 1480px | Laptop and below |
 | `md-` | 1080px | Tablet and below |
-| `sm-` | 640px | Mobile and below |
+| `sm-` | 720px | Mobile and below |
 
 Example:
 
