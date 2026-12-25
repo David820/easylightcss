@@ -129,6 +129,12 @@
 .pis {
   place-items: start;
 }
+.pie {
+  place-items: end;
+}
+.pistr {
+  place-items: stretch;
+}
 .fxdc {
   flex-direction: column;
 }
@@ -167,6 +173,9 @@
 }
 .jcsb {
   justify-content: space-between;
+}
+.jcsa {
+  justify-content: space-around;
 }
 .jcse {
   justify-content: space-evenly;
@@ -247,16 +256,19 @@
   text-align: center;
 }
 .tal {
-  text-align: left;
+  text-align: start;
 }
 .tar {
-  text-align: right;
+  text-align: end;
 }
 .ttc {
   text-transform: capitalize;
 }
 .ttu {
   text-transform: uppercase;
+}
+.ttl {
+  text-transform: lowercase;
 }
 .asra11 {
   aspect-ratio: 1/1;
@@ -288,6 +300,9 @@
 .mxwipr100 {
   max-width: 100%;
 }
+.hepr100 {
+  height: 100%;
+}
 .ofh {
   overflow: hidden;
 }
@@ -302,6 +317,12 @@
 }
 .ofxa {
   overflow-x: auto;
+}
+.ofxh {
+  overflow-x: hidden;
+}
+.ofyh {
+  overflow-y: hidden;
 }
 .bra05 {
   border-radius: 0.5rem;
@@ -342,11 +363,23 @@
 .ma-auto {
   margin: auto;
 }
+.mx-auto {
+  margin-inline: auto;
+}
 .my-auto {
   margin-block: auto;
 }
-.mx-auto {
-  margin-inline: auto;
+.mt-auto {
+  margin-block-start: auto;
+}
+.mb-auto {
+  margin-block-end: auto;
+}
+.ml-auto {
+  margin-inline-start: auto;
+}
+.mr-auto {
+  margin-inline-end: auto;
 }
 .ma0 {
   margin: 0rem;
@@ -1630,91 +1663,91 @@
   word-spacing: 8px;
 }
 .brd01 {
-  border: solid 0.1rem var(--border-color);
+  border: solid 0.1rem var(--border-color, currentColor);
 }
 .brdy01 {
-  border-block: solid 0.1rem var(--border-color);
+  border-block: solid 0.1rem var(--border-color, currentColor);
 }
 .brdx01 {
-  border-inline: solid 0.1rem var(--border-color);
+  border-inline: solid 0.1rem var(--border-color, currentColor);
 }
 .brdt01 {
-  border-block-start: solid 0.1rem var(--border-color);
+  border-block-start: solid 0.1rem var(--border-color, currentColor);
 }
 .brdb01 {
-  border-block-end: solid 0.1rem var(--border-color);
+  border-block-end: solid 0.1rem var(--border-color, currentColor);
 }
 .brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color);
+  border-inline-start: solid 0.1rem var(--border-color, currentColor);
 }
 .brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color);
+  border-inline-end: solid 0.1rem var(--border-color, currentColor);
 }
 .brd02 {
-  border: solid 0.2rem var(--border-color);
+  border: solid 0.2rem var(--border-color, currentColor);
 }
 .brdy02 {
-  border-block: solid 0.2rem var(--border-color);
+  border-block: solid 0.2rem var(--border-color, currentColor);
 }
 .brdx02 {
-  border-inline: solid 0.2rem var(--border-color);
+  border-inline: solid 0.2rem var(--border-color, currentColor);
 }
 .brdt02 {
-  border-block-start: solid 0.2rem var(--border-color);
+  border-block-start: solid 0.2rem var(--border-color, currentColor);
 }
 .brdb02 {
-  border-block-end: solid 0.2rem var(--border-color);
+  border-block-end: solid 0.2rem var(--border-color, currentColor);
 }
 .brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color);
+  border-inline-start: solid 0.2rem var(--border-color, currentColor);
 }
 .brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color);
+  border-inline-end: solid 0.2rem var(--border-color, currentColor);
 }
 .brd03 {
-  border: solid 0.3rem var(--border-color);
+  border: solid 0.3rem var(--border-color, currentColor);
 }
 .brdy03 {
-  border-block: solid 0.3rem var(--border-color);
+  border-block: solid 0.3rem var(--border-color, currentColor);
 }
 .brdx03 {
-  border-inline: solid 0.3rem var(--border-color);
+  border-inline: solid 0.3rem var(--border-color, currentColor);
 }
 .brdt03 {
-  border-block-start: solid 0.3rem var(--border-color);
+  border-block-start: solid 0.3rem var(--border-color, currentColor);
 }
 .brdb03 {
-  border-block-end: solid 0.3rem var(--border-color);
+  border-block-end: solid 0.3rem var(--border-color, currentColor);
 }
 .brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color);
+  border-inline-start: solid 0.3rem var(--border-color, currentColor);
 }
 .brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color);
+  border-inline-end: solid 0.3rem var(--border-color, currentColor);
 }
 .brd04 {
-  border: solid 0.4rem var(--border-color);
+  border: solid 0.4rem var(--border-color, currentColor);
 }
 .brdy04 {
-  border-block: solid 0.4rem var(--border-color);
+  border-block: solid 0.4rem var(--border-color, currentColor);
 }
 .brdx04 {
-  border-inline: solid 0.4rem var(--border-color);
+  border-inline: solid 0.4rem var(--border-color, currentColor);
 }
 .brdt04 {
-  border-block-start: solid 0.4rem var(--border-color);
+  border-block-start: solid 0.4rem var(--border-color, currentColor);
 }
 .brdb04 {
-  border-block-end: solid 0.4rem var(--border-color);
+  border-block-end: solid 0.4rem var(--border-color, currentColor);
 }
 .brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color);
+  border-inline-start: solid 0.4rem var(--border-color, currentColor);
 }
 .brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color);
+  border-inline-end: solid 0.4rem var(--border-color, currentColor);
 }
 .nott {
-  text-transform: unset;
+  text-transform: none;
 }
 .noasra {
   aspect-ratio: unset;
@@ -1775,6 +1808,30 @@
 }
 .nobra {
   border-radius: unset;
+}
+.nowi {
+  width: unset;
+}
+.nohe {
+  height: unset;
+}
+.nobrdl {
+  border-inline-start: unset;
+}
+.nobrdt {
+  border-block-start: unset;
+}
+.nobrdb {
+  border-block-end: unset;
+}
+.nobrdr {
+  border-inline-end: unset;
+}
+.nobrdx {
+  border-inline: unset;
+}
+.nobrdy {
+  border-block: unset;
 }
 
 @media (max-width: 1480px) {
@@ -1895,6 +1952,12 @@
 .xl-pis {
   place-items: start;
 }
+.xl-pie {
+  place-items: end;
+}
+.xl-pistr {
+  place-items: stretch;
+}
 .xl-fxdc {
   flex-direction: column;
 }
@@ -1933,6 +1996,9 @@
 }
 .xl-jcsb {
   justify-content: space-between;
+}
+.xl-jcsa {
+  justify-content: space-around;
 }
 .xl-jcse {
   justify-content: space-evenly;
@@ -2013,16 +2079,19 @@
   text-align: center;
 }
 .xl-tal {
-  text-align: left;
+  text-align: start;
 }
 .xl-tar {
-  text-align: right;
+  text-align: end;
 }
 .xl-ttc {
   text-transform: capitalize;
 }
 .xl-ttu {
   text-transform: uppercase;
+}
+.xl-ttl {
+  text-transform: lowercase;
 }
 .xl-asra11 {
   aspect-ratio: 1/1;
@@ -2054,6 +2123,9 @@
 .xl-mxwipr100 {
   max-width: 100%;
 }
+.xl-hepr100 {
+  height: 100%;
+}
 .xl-ofh {
   overflow: hidden;
 }
@@ -2068,6 +2140,12 @@
 }
 .xl-ofxa {
   overflow-x: auto;
+}
+.xl-ofxh {
+  overflow-x: hidden;
+}
+.xl-ofyh {
+  overflow-y: hidden;
 }
 .xl-bra05 {
   border-radius: 0.5rem;
@@ -2096,11 +2174,23 @@
 .xl-ma-auto {
   margin: auto;
 }
+.xl-mx-auto {
+  margin-inline: auto;
+}
 .xl-my-auto {
   margin-block: auto;
 }
-.xl-mx-auto {
-  margin-inline: auto;
+.xl-mt-auto {
+  margin-block-start: auto;
+}
+.xl-mb-auto {
+  margin-block-end: auto;
+}
+.xl-ml-auto {
+  margin-inline-start: auto;
+}
+.xl-mr-auto {
+  margin-inline-end: auto;
 }
 .xl-ma0 {
   margin: 0rem;
@@ -3335,92 +3425,140 @@
 .xl-fz6 {
   font-size: 6rem;
 }
+.xl-ls1 {
+  letter-spacing: 1px;
+}
+.xl-ws1 {
+  word-spacing: 1px;
+}
+.xl-ls2 {
+  letter-spacing: 2px;
+}
+.xl-ws2 {
+  word-spacing: 2px;
+}
+.xl-ls3 {
+  letter-spacing: 3px;
+}
+.xl-ws3 {
+  word-spacing: 3px;
+}
+.xl-ls4 {
+  letter-spacing: 4px;
+}
+.xl-ws4 {
+  word-spacing: 4px;
+}
+.xl-ls5 {
+  letter-spacing: 5px;
+}
+.xl-ws5 {
+  word-spacing: 5px;
+}
+.xl-ls6 {
+  letter-spacing: 6px;
+}
+.xl-ws6 {
+  word-spacing: 6px;
+}
+.xl-ls7 {
+  letter-spacing: 7px;
+}
+.xl-ws7 {
+  word-spacing: 7px;
+}
+.xl-ls8 {
+  letter-spacing: 8px;
+}
+.xl-ws8 {
+  word-spacing: 8px;
+}
 .xl-brd01 {
-  border: solid 0.1rem var(--border-color);
+  border: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdy01 {
-  border-block: solid 0.1rem var(--border-color);
+  border-block: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdx01 {
-  border-inline: solid 0.1rem var(--border-color);
+  border-inline: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color);
+  border-block-start: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color);
+  border-block-end: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color);
+  border-inline-start: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color);
+  border-inline-end: solid 0.1rem var(--border-color, currentColor);
 }
 .xl-brd02 {
-  border: solid 0.2rem var(--border-color);
+  border: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdy02 {
-  border-block: solid 0.2rem var(--border-color);
+  border-block: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdx02 {
-  border-inline: solid 0.2rem var(--border-color);
+  border-inline: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color);
+  border-block-start: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color);
+  border-block-end: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color);
+  border-inline-start: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color);
+  border-inline-end: solid 0.2rem var(--border-color, currentColor);
 }
 .xl-brd03 {
-  border: solid 0.3rem var(--border-color);
+  border: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdy03 {
-  border-block: solid 0.3rem var(--border-color);
+  border-block: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdx03 {
-  border-inline: solid 0.3rem var(--border-color);
+  border-inline: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color);
+  border-block-start: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color);
+  border-block-end: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color);
+  border-inline-start: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color);
+  border-inline-end: solid 0.3rem var(--border-color, currentColor);
 }
 .xl-brd04 {
-  border: solid 0.4rem var(--border-color);
+  border: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdy04 {
-  border-block: solid 0.4rem var(--border-color);
+  border-block: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdx04 {
-  border-inline: solid 0.4rem var(--border-color);
+  border-inline: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color);
+  border-block-start: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color);
+  border-block-end: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color);
+  border-inline-start: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color);
+  border-inline-end: solid 0.4rem var(--border-color, currentColor);
 }
 .xl-nott {
-  text-transform: unset;
+  text-transform: none;
 }
 .xl-noasra {
   aspect-ratio: unset;
@@ -3481,6 +3619,30 @@
 }
 .xl-nobra {
   border-radius: unset;
+}
+.xl-nowi {
+  width: unset;
+}
+.xl-nohe {
+  height: unset;
+}
+.xl-nobrdl {
+  border-inline-start: unset;
+}
+.xl-nobrdt {
+  border-block-start: unset;
+}
+.xl-nobrdb {
+  border-block-end: unset;
+}
+.xl-nobrdr {
+  border-inline-end: unset;
+}
+.xl-nobrdx {
+  border-inline: unset;
+}
+.xl-nobrdy {
+  border-block: unset;
 }
 }
 
@@ -3602,6 +3764,12 @@
 .md-pis {
   place-items: start;
 }
+.md-pie {
+  place-items: end;
+}
+.md-pistr {
+  place-items: stretch;
+}
 .md-fxdc {
   flex-direction: column;
 }
@@ -3640,6 +3808,9 @@
 }
 .md-jcsb {
   justify-content: space-between;
+}
+.md-jcsa {
+  justify-content: space-around;
 }
 .md-jcse {
   justify-content: space-evenly;
@@ -3720,16 +3891,19 @@
   text-align: center;
 }
 .md-tal {
-  text-align: left;
+  text-align: start;
 }
 .md-tar {
-  text-align: right;
+  text-align: end;
 }
 .md-ttc {
   text-transform: capitalize;
 }
 .md-ttu {
   text-transform: uppercase;
+}
+.md-ttl {
+  text-transform: lowercase;
 }
 .md-asra11 {
   aspect-ratio: 1/1;
@@ -3761,6 +3935,9 @@
 .md-mxwipr100 {
   max-width: 100%;
 }
+.md-hepr100 {
+  height: 100%;
+}
 .md-ofh {
   overflow: hidden;
 }
@@ -3775,6 +3952,12 @@
 }
 .md-ofxa {
   overflow-x: auto;
+}
+.md-ofxh {
+  overflow-x: hidden;
+}
+.md-ofyh {
+  overflow-y: hidden;
 }
 .md-bra05 {
   border-radius: 0.5rem;
@@ -3803,11 +3986,23 @@
 .md-ma-auto {
   margin: auto;
 }
+.md-mx-auto {
+  margin-inline: auto;
+}
 .md-my-auto {
   margin-block: auto;
 }
-.md-mx-auto {
-  margin-inline: auto;
+.md-mt-auto {
+  margin-block-start: auto;
+}
+.md-mb-auto {
+  margin-block-end: auto;
+}
+.md-ml-auto {
+  margin-inline-start: auto;
+}
+.md-mr-auto {
+  margin-inline-end: auto;
 }
 .md-ma0 {
   margin: 0rem;
@@ -5042,92 +5237,140 @@
 .md-fz6 {
   font-size: 6rem;
 }
+.md-ls1 {
+  letter-spacing: 1px;
+}
+.md-ws1 {
+  word-spacing: 1px;
+}
+.md-ls2 {
+  letter-spacing: 2px;
+}
+.md-ws2 {
+  word-spacing: 2px;
+}
+.md-ls3 {
+  letter-spacing: 3px;
+}
+.md-ws3 {
+  word-spacing: 3px;
+}
+.md-ls4 {
+  letter-spacing: 4px;
+}
+.md-ws4 {
+  word-spacing: 4px;
+}
+.md-ls5 {
+  letter-spacing: 5px;
+}
+.md-ws5 {
+  word-spacing: 5px;
+}
+.md-ls6 {
+  letter-spacing: 6px;
+}
+.md-ws6 {
+  word-spacing: 6px;
+}
+.md-ls7 {
+  letter-spacing: 7px;
+}
+.md-ws7 {
+  word-spacing: 7px;
+}
+.md-ls8 {
+  letter-spacing: 8px;
+}
+.md-ws8 {
+  word-spacing: 8px;
+}
 .md-brd01 {
-  border: solid 0.1rem var(--border-color);
+  border: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdy01 {
-  border-block: solid 0.1rem var(--border-color);
+  border-block: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdx01 {
-  border-inline: solid 0.1rem var(--border-color);
+  border-inline: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color);
+  border-block-start: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color);
+  border-block-end: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color);
+  border-inline-start: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color);
+  border-inline-end: solid 0.1rem var(--border-color, currentColor);
 }
 .md-brd02 {
-  border: solid 0.2rem var(--border-color);
+  border: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdy02 {
-  border-block: solid 0.2rem var(--border-color);
+  border-block: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdx02 {
-  border-inline: solid 0.2rem var(--border-color);
+  border-inline: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color);
+  border-block-start: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color);
+  border-block-end: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color);
+  border-inline-start: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color);
+  border-inline-end: solid 0.2rem var(--border-color, currentColor);
 }
 .md-brd03 {
-  border: solid 0.3rem var(--border-color);
+  border: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdy03 {
-  border-block: solid 0.3rem var(--border-color);
+  border-block: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdx03 {
-  border-inline: solid 0.3rem var(--border-color);
+  border-inline: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color);
+  border-block-start: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color);
+  border-block-end: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color);
+  border-inline-start: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color);
+  border-inline-end: solid 0.3rem var(--border-color, currentColor);
 }
 .md-brd04 {
-  border: solid 0.4rem var(--border-color);
+  border: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdy04 {
-  border-block: solid 0.4rem var(--border-color);
+  border-block: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdx04 {
-  border-inline: solid 0.4rem var(--border-color);
+  border-inline: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color);
+  border-block-start: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color);
+  border-block-end: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color);
+  border-inline-start: solid 0.4rem var(--border-color, currentColor);
 }
 .md-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color);
+  border-inline-end: solid 0.4rem var(--border-color, currentColor);
 }
 .md-nott {
-  text-transform: unset;
+  text-transform: none;
 }
 .md-noasra {
   aspect-ratio: unset;
@@ -5188,6 +5431,30 @@
 }
 .md-nobra {
   border-radius: unset;
+}
+.md-nowi {
+  width: unset;
+}
+.md-nohe {
+  height: unset;
+}
+.md-nobrdl {
+  border-inline-start: unset;
+}
+.md-nobrdt {
+  border-block-start: unset;
+}
+.md-nobrdb {
+  border-block-end: unset;
+}
+.md-nobrdr {
+  border-inline-end: unset;
+}
+.md-nobrdx {
+  border-inline: unset;
+}
+.md-nobrdy {
+  border-block: unset;
 }
 }
 
@@ -5309,6 +5576,12 @@
 .sm-pis {
   place-items: start;
 }
+.sm-pie {
+  place-items: end;
+}
+.sm-pistr {
+  place-items: stretch;
+}
 .sm-fxdc {
   flex-direction: column;
 }
@@ -5347,6 +5620,9 @@
 }
 .sm-jcsb {
   justify-content: space-between;
+}
+.sm-jcsa {
+  justify-content: space-around;
 }
 .sm-jcse {
   justify-content: space-evenly;
@@ -5427,16 +5703,19 @@
   text-align: center;
 }
 .sm-tal {
-  text-align: left;
+  text-align: start;
 }
 .sm-tar {
-  text-align: right;
+  text-align: end;
 }
 .sm-ttc {
   text-transform: capitalize;
 }
 .sm-ttu {
   text-transform: uppercase;
+}
+.sm-ttl {
+  text-transform: lowercase;
 }
 .sm-asra11 {
   aspect-ratio: 1/1;
@@ -5468,6 +5747,9 @@
 .sm-mxwipr100 {
   max-width: 100%;
 }
+.sm-hepr100 {
+  height: 100%;
+}
 .sm-ofh {
   overflow: hidden;
 }
@@ -5482,6 +5764,12 @@
 }
 .sm-ofxa {
   overflow-x: auto;
+}
+.sm-ofxh {
+  overflow-x: hidden;
+}
+.sm-ofyh {
+  overflow-y: hidden;
 }
 .sm-bra05 {
   border-radius: 0.5rem;
@@ -5510,11 +5798,23 @@
 .sm-ma-auto {
   margin: auto;
 }
+.sm-mx-auto {
+  margin-inline: auto;
+}
 .sm-my-auto {
   margin-block: auto;
 }
-.sm-mx-auto {
-  margin-inline: auto;
+.sm-mt-auto {
+  margin-block-start: auto;
+}
+.sm-mb-auto {
+  margin-block-end: auto;
+}
+.sm-ml-auto {
+  margin-inline-start: auto;
+}
+.sm-mr-auto {
+  margin-inline-end: auto;
 }
 .sm-ma0 {
   margin: 0rem;
@@ -6749,92 +7049,140 @@
 .sm-fz6 {
   font-size: 6rem;
 }
+.sm-ls1 {
+  letter-spacing: 1px;
+}
+.sm-ws1 {
+  word-spacing: 1px;
+}
+.sm-ls2 {
+  letter-spacing: 2px;
+}
+.sm-ws2 {
+  word-spacing: 2px;
+}
+.sm-ls3 {
+  letter-spacing: 3px;
+}
+.sm-ws3 {
+  word-spacing: 3px;
+}
+.sm-ls4 {
+  letter-spacing: 4px;
+}
+.sm-ws4 {
+  word-spacing: 4px;
+}
+.sm-ls5 {
+  letter-spacing: 5px;
+}
+.sm-ws5 {
+  word-spacing: 5px;
+}
+.sm-ls6 {
+  letter-spacing: 6px;
+}
+.sm-ws6 {
+  word-spacing: 6px;
+}
+.sm-ls7 {
+  letter-spacing: 7px;
+}
+.sm-ws7 {
+  word-spacing: 7px;
+}
+.sm-ls8 {
+  letter-spacing: 8px;
+}
+.sm-ws8 {
+  word-spacing: 8px;
+}
 .sm-brd01 {
-  border: solid 0.1rem var(--border-color);
+  border: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdy01 {
-  border-block: solid 0.1rem var(--border-color);
+  border-block: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdx01 {
-  border-inline: solid 0.1rem var(--border-color);
+  border-inline: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color);
+  border-block-start: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color);
+  border-block-end: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color);
+  border-inline-start: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color);
+  border-inline-end: solid 0.1rem var(--border-color, currentColor);
 }
 .sm-brd02 {
-  border: solid 0.2rem var(--border-color);
+  border: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdy02 {
-  border-block: solid 0.2rem var(--border-color);
+  border-block: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdx02 {
-  border-inline: solid 0.2rem var(--border-color);
+  border-inline: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color);
+  border-block-start: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color);
+  border-block-end: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color);
+  border-inline-start: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color);
+  border-inline-end: solid 0.2rem var(--border-color, currentColor);
 }
 .sm-brd03 {
-  border: solid 0.3rem var(--border-color);
+  border: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdy03 {
-  border-block: solid 0.3rem var(--border-color);
+  border-block: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdx03 {
-  border-inline: solid 0.3rem var(--border-color);
+  border-inline: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color);
+  border-block-start: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color);
+  border-block-end: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color);
+  border-inline-start: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color);
+  border-inline-end: solid 0.3rem var(--border-color, currentColor);
 }
 .sm-brd04 {
-  border: solid 0.4rem var(--border-color);
+  border: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdy04 {
-  border-block: solid 0.4rem var(--border-color);
+  border-block: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdx04 {
-  border-inline: solid 0.4rem var(--border-color);
+  border-inline: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color);
+  border-block-start: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color);
+  border-block-end: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color);
+  border-inline-start: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color);
+  border-inline-end: solid 0.4rem var(--border-color, currentColor);
 }
 .sm-nott {
-  text-transform: unset;
+  text-transform: none;
 }
 .sm-noasra {
   aspect-ratio: unset;
@@ -6895,5 +7243,29 @@
 }
 .sm-nobra {
   border-radius: unset;
+}
+.sm-nowi {
+  width: unset;
+}
+.sm-nohe {
+  height: unset;
+}
+.sm-nobrdl {
+  border-inline-start: unset;
+}
+.sm-nobrdt {
+  border-block-start: unset;
+}
+.sm-nobrdb {
+  border-block-end: unset;
+}
+.sm-nobrdr {
+  border-inline-end: unset;
+}
+.sm-nobrdx {
+  border-inline: unset;
+}
+.sm-nobrdy {
+  border-block: unset;
 }
 }

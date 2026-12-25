@@ -69,6 +69,8 @@ const utilities = [
   // place / align / justify
   ["pic", "place-items: center"],
   ["pis", "place-items: start"],
+  ["pie", "place-items: end"],
+  ["pistr", "place-items: stretch"],
   ["fxdc", "flex-direction: column"],
   ["fxcr", "flex-direction: column-reverse"],
   ["row", "flex-direction: row"],
@@ -82,6 +84,7 @@ const utilities = [
   ["jcfs", "justify-content: flex-start"],
   ["jcfe", "justify-content: flex-end"],
   ["jcsb", "justify-content: space-between"],
+  ["jcsa", "justify-content: space-around"],
   ["jcse", "justify-content: space-evenly"],
   ["jsc", "justify-self: center"],
   ["jsfs", "justify-self: flex-start"],
@@ -114,10 +117,12 @@ const utilities = [
 
   // text
   ["tac", "text-align: center"],
-  ["tal", "text-align: left"],
-  ["tar", "text-align: right"],
+  ["tal", "text-align: start"],
+  ["tar", "text-align: end"],
   ["ttc", "text-transform: capitalize"],
   ["ttu", "text-transform: uppercase"],
+  ["ttl", "text-transform: lowercase"],
+
 
   // aspect ratio
   ["asra11", "aspect-ratio: 1/1"],
@@ -132,6 +137,8 @@ const utilities = [
   ["mnwi0", "min-width: 0"],
   ["mnhe0", "min-height: 0"],
   ["mxwipr100", "max-width: 100%"],
+  ["hepr100", "height: 100%"],
+
 
   // overflow
   ["ofh", "overflow: hidden"],
@@ -139,6 +146,9 @@ const utilities = [
   ["ofv", "overflow: visible"],
   ["ofya", "overflow-y: auto"],
   ["ofxa", "overflow-x: auto"],
+  ["ofxh", "overflow-x: hidden"],
+  ["ofyh", "overflow-y: hidden"],
+
 
   // radius
   ["bra05", "border-radius: 0.5rem"],
@@ -157,33 +167,35 @@ const utilities = [
   ["notch", "corner-shape: notch"],
 ];
 
-const spacing = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "25", "3", "35", "4", "5", "6", "8", "10"];
-const spacingVal = {
-  "0": "0rem",
-  "025": "0.25rem",
-  "05": "0.5rem",
-  "075": "0.75rem",
-  "1": "1rem",
-  "125": "1.25rem",
-  "15": "1.5rem",
-  "175": "1.75rem",
-  "2": "2rem",
-  "25": "2.5rem",
-  "3": "3rem",
-  "35": "3.5rem",
-  "4": "4rem",
-  "5": "5rem",
-  "6": "6rem",
-  "8": "8rem",
-  "10": "10rem",
-};
+const spacingVal = [
+  ["0", "0rem"],
+  ["025", "0.25rem"],
+  ["05", "0.5rem"],
+  ["075", "0.75rem"],
+  ["1", "1rem"],
+  ["125", "1.25rem"],
+  ["15", "1.5rem"],
+  ["175", "1.75rem"],
+  ["2", "2rem"],
+  ["25", "2.5rem"],
+  ["3", "3rem"],
+  ["35", "3.5rem"],
+  ["4", "4rem"],
+  ["5", "5rem"],
+  ["6", "6rem"],
+  ["8", "8rem"],
+  ["10", "10rem"],
+];
 
 const marginRules = [];
 marginRules.push(["ma-auto", "margin: auto"]);
-marginRules.push(["my-auto", "margin-block: auto"]);
 marginRules.push(["mx-auto", "margin-inline: auto"]);
-for (const k of spacing) {
-  const v = spacingVal[k];
+marginRules.push(["my-auto", "margin-block: auto"]);
+marginRules.push(["mt-auto", "margin-block-start: auto"]);
+marginRules.push(["mb-auto", "margin-block-end: auto"]);
+marginRules.push(["ml-auto", "margin-inline-start: auto"]);
+marginRules.push(["mr-auto", "margin-inline-end: auto"]);
+for (const [k, v] of spacingVal) {
   marginRules.push([`ma${k}`, `margin: ${v}`]);
   marginRules.push([`my${k}`, `margin-block: ${v}`]);
   marginRules.push([`mx${k}`, `margin-inline: ${v}`]);
@@ -194,8 +206,7 @@ for (const k of spacing) {
 }
 
 const paddingRules = [];
-for (const k of spacing) {
-  const v = spacingVal[k];
+for (const [k, v] of spacingVal) {
   paddingRules.push([`pa${k}`, `padding: ${v}`]);
   paddingRules.push([`py${k}`, `padding-block: ${v}`]);
   paddingRules.push([`px${k}`, `padding-inline: ${v}`]);
@@ -205,13 +216,12 @@ for (const k of spacing) {
   paddingRules.push([`pr${k}`, `padding-inline-end: ${v}`]);
 }
 
-const gapVals = ["0", "025", "05", "075", "1", "125", "15", "175", "2", "25", "3", "35", "4", "45", "5", "55", "6"];
-const gapVal = {
-  "0": "0rem", "025": "0.25rem", "05": "0.5rem", "075": "0.75rem", "1": "1rem",
-  "125": "1.25rem", "15": "1.5rem", "175": "1.75rem", "2": "2rem", "25": "2.5rem", "3": "3rem", "35": "3.5rem",
-  "4": "4rem", "45": "4.5rem", "5": "5rem", "55": "5.5rem", "6": "6rem",
-};
-const gapRules = gapVals.map((k) => [`gp${k}`, `gap: ${gapVal[k]}`]);
+const gapVal = [
+  ["0", "0rem"], ["025", "0.25rem"], ["05", "0.5rem"], ["075", "0.75rem"], ["1", "1rem"],
+  ["125", "1.25rem"], ["15", "1.5rem"], ["175", "1.75rem"], ["2", "2rem"], ["25", "2.5rem"], ["3", "3rem"], ["35", "3.5rem"],
+  ["4", "4rem"], ["45", "4.5rem"], ["5", "5rem"], ["55", "5.5rem"], ["6", "6rem"],
+];
+const gapRules = gapVal.map(([k, v]) => [`gp${k}`, `gap: ${v}`]);
 
 const fixedSizes = [32, 40, 48, 56, 64, 72, 80, 120, 160, 200, 240, 280, 320, 360, 400, 480, 560, 640, 720, 800, 880, 960, 1040, 1120, 1200];
 const sizeRules = [];
@@ -231,13 +241,8 @@ const dvhVals = [5, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100];
 const dvhRules = [];
 for (const n of dvhVals) {
   dvhRules.push([`dvh${n}`, `height: ${n}dvh`]);
-  if (n === 100) {
-    dvhRules.push(["mindvh100", "min-height: 100dvh"]);
-    dvhRules.push(["maxdvh100", "max-height: 100dvh"]);
-  } else {
-    dvhRules.push([`mindvh${n}`, `min-height: ${n}dvh`]);
-    dvhRules.push([`maxdvh${n}`, `max-height: ${n}dvh`]);
-  }
+  dvhRules.push([`mindvh${n}`, `min-height: ${n}dvh`]);
+  dvhRules.push([`maxdvh${n}`, `max-height: ${n}dvh`]);
 }
 
 const lhRules = [
@@ -264,7 +269,7 @@ for (let i = 1; i <= 8; i++) {
 const borderRules = [];
 for (const n of ["01", "02", "03", "04"]) {
   const w = { "01": "0.1rem", "02": "0.2rem", "03": "0.3rem", "04": "0.4rem" }[n];
-  const b = `solid ${w} var(--border-color)`;
+  const b = `solid ${w} var(--border-color, currentColor)`;
   borderRules.push([`brd${n}`, `border: ${b}`]);
   borderRules.push([`brdy${n}`, `border-block: ${b}`]);
   borderRules.push([`brdx${n}`, `border-inline: ${b}`]);
@@ -276,7 +281,7 @@ for (const n of ["01", "02", "03", "04"]) {
 
 // Resets are emitted last so they win at equal specificity over any value-setting utility.
 const resetRules = [
-  ["nott", "text-transform: unset"],
+  ["nott", "text-transform: none"],
   ["noasra", "aspect-ratio: unset"],
   ["nogp", "gap: unset"],
   ["noma", "margin: unset"],
@@ -297,6 +302,14 @@ const resetRules = [
   ["nobgc", "background-color: unset"],
   ["nobrd", "border: unset"],
   ["nobra", "border-radius: unset"],
+  ["nowi", "width: unset"],
+  ["nohe", "height: unset"],
+  ["nobrdl", "border-inline-start: unset"],
+  ["nobrdt", "border-block-start: unset"],
+  ["nobrdb", "border-block-end: unset"],
+  ["nobrdr", "border-inline-end: unset"],
+  ["nobrdx", "border-inline: unset"],
+  ["nobrdy", "border-block: unset"],
 ];
 
 const allRules = [
@@ -320,29 +333,27 @@ const responsiveNames = new Set([
   // display/layout
   "df", "db", "dg", "dn", "di", "dib", "dif", "gtc1", "gtc2", "gtc3", "gtc4", "gtc5", "gtc6",
   "fxdc", "fxcr", "row", "rowrev", "fxwp", "fwwr", "nowrap", "fwba", "nofgr", "fgr1", "nofsh", "fsh1",
-  "jcc", "jcfs", "jcfe", "jcsb", "jcse", "jsc", "jsfs", "jsfe",
+  "jcc", "jcfs", "jcfe", "jcsb", "jcsa", "jcse", "jsc", "jsfs", "jsfe",
   "asc", "asfs", "asfe", "flx1", "noflx", "aic", "aifs", "aife", "aib", "ais",
-  "pic", "pis", "ofh", "ofa", "ofv", "ofya", "ofxa",
+  "pic", "pis", "pie", "pistr", "ofh", "ofa", "ofv", "ofya", "ofxa", "ofxh", "ofyh",
   // position
   "por", "poa", "pof", "pos", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
   // opacity
   "opc0", "opc25", "opc5", "opc75", "opc1",
   // text
-  "tac", "tal", "tar", "ttc", "ttu", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
+  "tac", "tal", "tar", "ttc", "ttu", "ttl", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
   // sizing
-  "wimax", "wauto", "hemax", "heauto", "mnwi0", "mnhe0", "mxwipr100", "str", "wipr20", "wipr25", "wipr33", "wipr50", "wipr66", "wipr75", "wipr80", "wipr90", "wipr100",
+  "wimax", "wauto", "hemax", "heauto", "mnwi0", "mnhe0", "mxwipr100", "hepr100", "str",
   // aspect ratio
   "asra11", "asra23", "asra169",
   // radius
   "bra05", "bra1", "bra15", "bra2", "bra4", "bra8", "bra16", "brmax",
   // misc useful
-  "mx-auto", "my-auto", "ma-auto", "contain", "cover", "zi9", "zi99", "zi999", "poev", "nopoev",
-  // resets (all unset rules)
-  "nott", "noasra", "nogp", "noma", "nomx", "nomy", "nopa", "nopx", "nopy", "nobg", "nobgc", "nobrd", "nobra",
+  "contain", "cover", "zi9", "zi99", "zi999", "poev", "nopoev",
 ]);
 
-// also make all spacing, gap, size, dvh, font-size, line-height, border, reset responsive
-for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...borderRules, ...resetRules]) {
+// also make all spacing, gap, size, dvh, font-size, line-height, tracking, border, reset responsive
+for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...resetRules]) {
   responsiveNames.add(name);
 }
 
@@ -373,7 +384,6 @@ function minify(source) {
     .replace(/\s+/g, " ")
     .replace(/\s*([{}:;,])\s*/g, "$1")
     .replace(/;}/g, "}")
-    .replace(/\) \{/g, "){")
     .trim() + "\n";
 }
 
@@ -382,7 +392,7 @@ writeFileSync(outFile, css);
 const minFile = outFile.replace(/\.css$/, ".min.css");
 writeFileSync(minFile, minify(css));
 
-const lineCount = css.split("\n").length;
+const lineCount = css.trimEnd().split("\n").length;
 const responsiveCount = responsiveRules.length * Object.keys(breakpoints).length;
 console.log(`Generated ${outFile}`);
 console.log(`Generated ${minFile}`);
