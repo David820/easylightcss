@@ -3,8 +3,17 @@
 .fwba {
   flex-wrap: balance;
 }
+.fwwr {
+  flex-wrap: wrap-reverse;
+}
+.nowrap {
+  flex-wrap: nowrap;
+}
 .break-all {
   word-break: break-all;
+}
+.wbnormal {
+  word-break: normal;
 }
 .str {
   width: 100%; height: 100%;
@@ -12,14 +21,32 @@
 .nopoev {
   pointer-events: none;
 }
+.poev {
+  pointer-events: auto;
+}
 .contain {
   object-fit: contain;
+}
+.cover {
+  object-fit: cover;
 }
 .toe {
   text-overflow: ellipsis;
 }
 .wsno {
   white-space: nowrap;
+}
+.wsnormal {
+  white-space: normal;
+}
+.tdn {
+  text-decoration: none;
+}
+.tdu {
+  text-decoration: underline;
+}
+.usn {
+  user-select: none;
 }
 .cup {
   cursor: pointer;
@@ -71,6 +98,12 @@
 }
 .di {
   display: inline;
+}
+.dib {
+  display: inline-block;
+}
+.dif {
+  display: inline-flex;
 }
 .gtc1 {
   grid-template-columns: repeat(1, 1fr);
@@ -186,6 +219,9 @@
 .pof {
   position: fixed;
 }
+.pos {
+  position: sticky;
+}
 .poa-center {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
 }
@@ -234,11 +270,32 @@
 .wimax {
   width: max-content;
 }
+.wauto {
+  width: auto;
+}
 .hemax {
   height: max-content;
 }
+.heauto {
+  height: auto;
+}
+.mnwi0 {
+  min-width: 0;
+}
+.mnhe0 {
+  min-height: 0;
+}
+.mxwipr100 {
+  max-width: 100%;
+}
 .ofh {
   overflow: hidden;
+}
+.ofa {
+  overflow: auto;
+}
+.ofv {
+  overflow: visible;
 }
 .ofya {
   overflow-y: auto;
@@ -1674,6 +1731,18 @@
 .nomy {
   margin-block: unset;
 }
+.nomt {
+  margin-block-start: unset;
+}
+.nomb {
+  margin-block-end: unset;
+}
+.noml {
+  margin-inline-start: unset;
+}
+.nomr {
+  margin-inline-end: unset;
+}
 .nopa {
   padding: unset;
 }
@@ -1683,8 +1752,23 @@
 .nopy {
   padding-block: unset;
 }
+.nopt {
+  padding-block-start: unset;
+}
+.nopb {
+  padding-block-end: unset;
+}
+.nopl {
+  padding-inline-start: unset;
+}
+.nopr {
+  padding-inline-end: unset;
+}
 .nobg {
   background: unset;
+}
+.nobgc {
+  background-color: unset;
 }
 .nobrd {
   border: unset;
@@ -1694,20 +1778,53 @@
 }
 
 @media (max-width: 1480px) {
+.xl-fwba {
+  flex-wrap: balance;
+}
+.xl-fwwr {
+  flex-wrap: wrap-reverse;
+}
+.xl-nowrap {
+  flex-wrap: nowrap;
+}
 .xl-break-all {
   word-break: break-all;
+}
+.xl-wbnormal {
+  word-break: normal;
 }
 .xl-str {
   width: 100%; height: 100%;
 }
+.xl-nopoev {
+  pointer-events: none;
+}
+.xl-poev {
+  pointer-events: auto;
+}
 .xl-contain {
   object-fit: contain;
+}
+.xl-cover {
+  object-fit: cover;
 }
 .xl-toe {
   text-overflow: ellipsis;
 }
 .xl-wsno {
   white-space: nowrap;
+}
+.xl-wsnormal {
+  white-space: normal;
+}
+.xl-tdn {
+  text-decoration: none;
+}
+.xl-tdu {
+  text-decoration: underline;
+}
+.xl-usn {
+  user-select: none;
 }
 .xl-top {
   inset-block-start: 0;
@@ -1747,6 +1864,12 @@
 }
 .xl-di {
   display: inline;
+}
+.xl-dib {
+  display: inline-block;
+}
+.xl-dif {
+  display: inline-flex;
 }
 .xl-gtc1 {
   grid-template-columns: repeat(1, 1fr);
@@ -1862,6 +1985,9 @@
 .xl-pof {
   position: fixed;
 }
+.xl-pos {
+  position: sticky;
+}
 .xl-poa-center {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
 }
@@ -1910,11 +2036,32 @@
 .xl-wimax {
   width: max-content;
 }
+.xl-wauto {
+  width: auto;
+}
 .xl-hemax {
   height: max-content;
 }
+.xl-heauto {
+  height: auto;
+}
+.xl-mnwi0 {
+  min-width: 0;
+}
+.xl-mnhe0 {
+  min-height: 0;
+}
+.xl-mxwipr100 {
+  max-width: 100%;
+}
 .xl-ofh {
   overflow: hidden;
+}
+.xl-ofa {
+  overflow: auto;
+}
+.xl-ofv {
+  overflow: visible;
 }
 .xl-ofya {
   overflow-y: auto;
@@ -3290,6 +3437,18 @@
 .xl-nomy {
   margin-block: unset;
 }
+.xl-nomt {
+  margin-block-start: unset;
+}
+.xl-nomb {
+  margin-block-end: unset;
+}
+.xl-noml {
+  margin-inline-start: unset;
+}
+.xl-nomr {
+  margin-inline-end: unset;
+}
 .xl-nopa {
   padding: unset;
 }
@@ -3299,8 +3458,23 @@
 .xl-nopy {
   padding-block: unset;
 }
+.xl-nopt {
+  padding-block-start: unset;
+}
+.xl-nopb {
+  padding-block-end: unset;
+}
+.xl-nopl {
+  padding-inline-start: unset;
+}
+.xl-nopr {
+  padding-inline-end: unset;
+}
 .xl-nobg {
   background: unset;
+}
+.xl-nobgc {
+  background-color: unset;
 }
 .xl-nobrd {
   border: unset;
@@ -3311,20 +3485,53 @@
 }
 
 @media (max-width: 1080px) {
+.md-fwba {
+  flex-wrap: balance;
+}
+.md-fwwr {
+  flex-wrap: wrap-reverse;
+}
+.md-nowrap {
+  flex-wrap: nowrap;
+}
 .md-break-all {
   word-break: break-all;
+}
+.md-wbnormal {
+  word-break: normal;
 }
 .md-str {
   width: 100%; height: 100%;
 }
+.md-nopoev {
+  pointer-events: none;
+}
+.md-poev {
+  pointer-events: auto;
+}
 .md-contain {
   object-fit: contain;
+}
+.md-cover {
+  object-fit: cover;
 }
 .md-toe {
   text-overflow: ellipsis;
 }
 .md-wsno {
   white-space: nowrap;
+}
+.md-wsnormal {
+  white-space: normal;
+}
+.md-tdn {
+  text-decoration: none;
+}
+.md-tdu {
+  text-decoration: underline;
+}
+.md-usn {
+  user-select: none;
 }
 .md-top {
   inset-block-start: 0;
@@ -3364,6 +3571,12 @@
 }
 .md-di {
   display: inline;
+}
+.md-dib {
+  display: inline-block;
+}
+.md-dif {
+  display: inline-flex;
 }
 .md-gtc1 {
   grid-template-columns: repeat(1, 1fr);
@@ -3479,6 +3692,9 @@
 .md-pof {
   position: fixed;
 }
+.md-pos {
+  position: sticky;
+}
 .md-poa-center {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
 }
@@ -3527,11 +3743,32 @@
 .md-wimax {
   width: max-content;
 }
+.md-wauto {
+  width: auto;
+}
 .md-hemax {
   height: max-content;
 }
+.md-heauto {
+  height: auto;
+}
+.md-mnwi0 {
+  min-width: 0;
+}
+.md-mnhe0 {
+  min-height: 0;
+}
+.md-mxwipr100 {
+  max-width: 100%;
+}
 .md-ofh {
   overflow: hidden;
+}
+.md-ofa {
+  overflow: auto;
+}
+.md-ofv {
+  overflow: visible;
 }
 .md-ofya {
   overflow-y: auto;
@@ -4907,6 +5144,18 @@
 .md-nomy {
   margin-block: unset;
 }
+.md-nomt {
+  margin-block-start: unset;
+}
+.md-nomb {
+  margin-block-end: unset;
+}
+.md-noml {
+  margin-inline-start: unset;
+}
+.md-nomr {
+  margin-inline-end: unset;
+}
 .md-nopa {
   padding: unset;
 }
@@ -4916,8 +5165,23 @@
 .md-nopy {
   padding-block: unset;
 }
+.md-nopt {
+  padding-block-start: unset;
+}
+.md-nopb {
+  padding-block-end: unset;
+}
+.md-nopl {
+  padding-inline-start: unset;
+}
+.md-nopr {
+  padding-inline-end: unset;
+}
 .md-nobg {
   background: unset;
+}
+.md-nobgc {
+  background-color: unset;
 }
 .md-nobrd {
   border: unset;
@@ -4928,20 +5192,53 @@
 }
 
 @media (max-width: 720px) {
+.sm-fwba {
+  flex-wrap: balance;
+}
+.sm-fwwr {
+  flex-wrap: wrap-reverse;
+}
+.sm-nowrap {
+  flex-wrap: nowrap;
+}
 .sm-break-all {
   word-break: break-all;
+}
+.sm-wbnormal {
+  word-break: normal;
 }
 .sm-str {
   width: 100%; height: 100%;
 }
+.sm-nopoev {
+  pointer-events: none;
+}
+.sm-poev {
+  pointer-events: auto;
+}
 .sm-contain {
   object-fit: contain;
+}
+.sm-cover {
+  object-fit: cover;
 }
 .sm-toe {
   text-overflow: ellipsis;
 }
 .sm-wsno {
   white-space: nowrap;
+}
+.sm-wsnormal {
+  white-space: normal;
+}
+.sm-tdn {
+  text-decoration: none;
+}
+.sm-tdu {
+  text-decoration: underline;
+}
+.sm-usn {
+  user-select: none;
 }
 .sm-top {
   inset-block-start: 0;
@@ -4981,6 +5278,12 @@
 }
 .sm-di {
   display: inline;
+}
+.sm-dib {
+  display: inline-block;
+}
+.sm-dif {
+  display: inline-flex;
 }
 .sm-gtc1 {
   grid-template-columns: repeat(1, 1fr);
@@ -5096,6 +5399,9 @@
 .sm-pof {
   position: fixed;
 }
+.sm-pos {
+  position: sticky;
+}
 .sm-poa-center {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
 }
@@ -5144,11 +5450,32 @@
 .sm-wimax {
   width: max-content;
 }
+.sm-wauto {
+  width: auto;
+}
 .sm-hemax {
   height: max-content;
 }
+.sm-heauto {
+  height: auto;
+}
+.sm-mnwi0 {
+  min-width: 0;
+}
+.sm-mnhe0 {
+  min-height: 0;
+}
+.sm-mxwipr100 {
+  max-width: 100%;
+}
 .sm-ofh {
   overflow: hidden;
+}
+.sm-ofa {
+  overflow: auto;
+}
+.sm-ofv {
+  overflow: visible;
 }
 .sm-ofya {
   overflow-y: auto;
@@ -6524,6 +6851,18 @@
 .sm-nomy {
   margin-block: unset;
 }
+.sm-nomt {
+  margin-block-start: unset;
+}
+.sm-nomb {
+  margin-block-end: unset;
+}
+.sm-noml {
+  margin-inline-start: unset;
+}
+.sm-nomr {
+  margin-inline-end: unset;
+}
 .sm-nopa {
   padding: unset;
 }
@@ -6533,8 +6872,23 @@
 .sm-nopy {
   padding-block: unset;
 }
+.sm-nopt {
+  padding-block-start: unset;
+}
+.sm-nopb {
+  padding-block-end: unset;
+}
+.sm-nopl {
+  padding-inline-start: unset;
+}
+.sm-nopr {
+  padding-inline-end: unset;
+}
 .sm-nobg {
   background: unset;
+}
+.sm-nobgc {
+  background-color: unset;
 }
 .sm-nobrd {
   border: unset;

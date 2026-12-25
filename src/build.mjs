@@ -17,12 +17,21 @@ const mediaQuery = (px) => `(max-width: ${px}px)`;
 const utilities = [
   // text / misc
   ["fwba", "flex-wrap: balance"],
+  ["fwwr", "flex-wrap: wrap-reverse"],
+  ["nowrap", "flex-wrap: nowrap"],
   ["break-all", "word-break: break-all"],
+  ["wbnormal", "word-break: normal"],
   ["str", "width: 100%; height: 100%"],
   ["nopoev", "pointer-events: none"],
+  ["poev", "pointer-events: auto"],
   ["contain", "object-fit: contain"],
+  ["cover", "object-fit: cover"],
   ["toe", "text-overflow: ellipsis"],
   ["wsno", "white-space: nowrap"],
+  ["wsnormal", "white-space: normal"],
+  ["tdn", "text-decoration: none"],
+  ["tdu", "text-decoration: underline"],
+  ["usn", "user-select: none"],
   ["cup", "cursor: pointer"],
   ["nocup", "cursor: none"],
   ["notallowed", "cursor: not-allowed"],
@@ -46,6 +55,8 @@ const utilities = [
   ["dg", "display: grid"],
   ["dn", "display: none"],
   ["di", "display: inline"],
+  ["dib", "display: inline-block"],
+  ["dif", "display: inline-flex"],
 
   // grid
   ["gtc1", "grid-template-columns: repeat(1, 1fr)"],
@@ -90,6 +101,7 @@ const utilities = [
   ["por", "position: relative"],
   ["poa", "position: absolute"],
   ["pof", "position: fixed"],
+  ["pos", "position: sticky"],
   ["poa-center", "position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%)"],
   ["pof-center", "position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%)"],
 
@@ -114,10 +126,17 @@ const utilities = [
 
   // sizing helpers
   ["wimax", "width: max-content"],
+  ["wauto", "width: auto"],
   ["hemax", "height: max-content"],
+  ["heauto", "height: auto"],
+  ["mnwi0", "min-width: 0"],
+  ["mnhe0", "min-height: 0"],
+  ["mxwipr100", "max-width: 100%"],
 
   // overflow
   ["ofh", "overflow: hidden"],
+  ["ofa", "overflow: auto"],
+  ["ofv", "overflow: visible"],
   ["ofya", "overflow-y: auto"],
   ["ofxa", "overflow-x: auto"],
 
@@ -263,10 +282,19 @@ const resetRules = [
   ["noma", "margin: unset"],
   ["nomx", "margin-inline: unset"],
   ["nomy", "margin-block: unset"],
+  ["nomt", "margin-block-start: unset"],
+  ["nomb", "margin-block-end: unset"],
+  ["noml", "margin-inline-start: unset"],
+  ["nomr", "margin-inline-end: unset"],
   ["nopa", "padding: unset"],
   ["nopx", "padding-inline: unset"],
   ["nopy", "padding-block: unset"],
+  ["nopt", "padding-block-start: unset"],
+  ["nopb", "padding-block-end: unset"],
+  ["nopl", "padding-inline-start: unset"],
+  ["nopr", "padding-inline-end: unset"],
   ["nobg", "background: unset"],
+  ["nobgc", "background-color: unset"],
   ["nobrd", "border: unset"],
   ["nobra", "border-radius: unset"],
 ];
@@ -290,31 +318,31 @@ const allRules = [
 // Keep it focused: layout, spacing, sizing, text alignment/size, overflow, position, visibility.
 const responsiveNames = new Set([
   // display/layout
-  "df", "db", "dg", "dn", "di", "gtc1", "gtc2", "gtc3", "gtc4", "gtc5", "gtc6",
-  "fxdc", "fxcr", "row", "rowrev", "fxwp", "nofgr", "fgr1", "nofsh", "fsh1",
+  "df", "db", "dg", "dn", "di", "dib", "dif", "gtc1", "gtc2", "gtc3", "gtc4", "gtc5", "gtc6",
+  "fxdc", "fxcr", "row", "rowrev", "fxwp", "fwwr", "nowrap", "fwba", "nofgr", "fgr1", "nofsh", "fsh1",
   "jcc", "jcfs", "jcfe", "jcsb", "jcse", "jsc", "jsfs", "jsfe",
   "asc", "asfs", "asfe", "flx1", "noflx", "aic", "aifs", "aife", "aib", "ais",
-  "pic", "pis", "ofh", "ofya", "ofxa",
+  "pic", "pis", "ofh", "ofa", "ofv", "ofya", "ofxa",
   // position
-  "por", "poa", "pof", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
+  "por", "poa", "pof", "pos", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
   // opacity
   "opc0", "opc25", "opc5", "opc75", "opc1",
   // text
-  "tac", "tal", "tar", "ttc", "ttu", "toe", "wsno", "break-all",
+  "tac", "tal", "tar", "ttc", "ttu", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
   // sizing
-  "wimax", "hemax", "str", "wipr20", "wipr25", "wipr33", "wipr50", "wipr66", "wipr75", "wipr80", "wipr90", "wipr100",
+  "wimax", "wauto", "hemax", "heauto", "mnwi0", "mnhe0", "mxwipr100", "str", "wipr20", "wipr25", "wipr33", "wipr50", "wipr66", "wipr75", "wipr80", "wipr90", "wipr100",
   // aspect ratio
   "asra11", "asra23", "asra169",
   // radius
   "bra05", "bra1", "bra15", "bra2", "bra4", "bra8", "bra16", "brmax",
   // misc useful
-  "mx-auto", "my-auto", "ma-auto", "contain", "zi9", "zi99", "zi999",
+  "mx-auto", "my-auto", "ma-auto", "contain", "cover", "zi9", "zi99", "zi999", "poev", "nopoev",
   // resets (all unset rules)
-  "nott", "noasra", "nogp", "noma", "nomx", "nomy", "nopa", "nopx", "nopy", "nobg", "nobrd", "nobra",
+  "nott", "noasra", "nogp", "noma", "nomx", "nomy", "nopa", "nopx", "nopy", "nobg", "nobgc", "nobrd", "nobra",
 ]);
 
-// also make all spacing, gap, size, dvh, font-size, line-height, border responsive
-for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...borderRules]) {
+// also make all spacing, gap, size, dvh, font-size, line-height, border, reset responsive
+for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...borderRules, ...resetRules]) {
   responsiveNames.add(name);
 }
 
