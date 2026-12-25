@@ -297,18 +297,24 @@ const responsiveNames = new Set([
   "pic", "pis", "ofh", "ofya", "ofxa",
   // position
   "por", "poa", "pof", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
+  // opacity
+  "opc0", "opc25", "opc5", "opc75", "opc1",
   // text
-  "tac", "tal", "tar", "ttc", "ttu",
+  "tac", "tal", "tar", "ttc", "ttu", "toe", "wsno", "break-all",
   // sizing
   "wimax", "hemax", "str", "wipr20", "wipr25", "wipr33", "wipr50", "wipr66", "wipr75", "wipr80", "wipr90", "wipr100",
+  // aspect ratio
+  "asra11", "asra23", "asra169",
+  // radius
+  "bra05", "bra1", "bra15", "bra2", "bra4", "bra8", "bra16", "brmax",
   // misc useful
-  "mx-auto", "my-auto", "ma-auto",
+  "mx-auto", "my-auto", "ma-auto", "contain", "zi9", "zi99", "zi999",
   // resets (all unset rules)
   "nott", "noasra", "nogp", "noma", "nomx", "nomy", "nopa", "nopx", "nopy", "nobg", "nobrd", "nobra",
 ]);
 
-// also make all spacing, gap, size, dvh, font-size, line-height responsive
-for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules]) {
+// also make all spacing, gap, size, dvh, font-size, line-height, border responsive
+for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...borderRules]) {
   responsiveNames.add(name);
 }
 
