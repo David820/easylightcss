@@ -229,7 +229,10 @@ const fixedSizes = [32, 40, 48, 56, 64, 72, 80, 120, 160, 200, 240, 280, 320, 36
 const sizeRules = [];
 for (const n of fixedSizes) {
   sizeRules.push([`wi${n}`, `width: ${n}px`]);
-  sizeRules.push([`mxwi${n}`, `max-width: ${n}px`]);
+  sizeRules.push([`maxwi${n}`, `max-width: ${n}px`]);
+  sizeRules.push([`minwi${n}`, `min-width: ${n}px`]);
+  sizeRules.push([`maxhe${n}`, `max-height: ${n}px`]);
+  sizeRules.push([`minhe${n}`, `min-height: ${n}px`]);
   sizeRules.push([`he${n}`, `height: ${n}px`]);
 }
 
@@ -305,7 +308,12 @@ const resetRules = [
   ["nobrd", "border: unset"],
   ["nobra", "border-radius: unset"],
   ["nowi", "width: unset"],
+  ["nowi", "width: unset"],
+  ["nomaxwi", "max-width: unset"],
+  ["nominwi", "min-width: unset"],
   ["nohe", "height: unset"],
+  ["nomaxhe", "max-height: unset"],
+  ["nominhe", "min-height: unset"],
   ["nobrdl", "border-inline-start: unset"],
   ["nobrdt", "border-block-start: unset"],
   ["nobrdb", "border-block-end: unset"],
