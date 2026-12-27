@@ -117,8 +117,8 @@ const utilities = [
 
   // text
   ["tac", "text-align: center"],
-  ["tal", "text-align: start"],
-  ["tar", "text-align: end"],
+  ["tas", "text-align: start"],
+  ["tae", "text-align: end"],
   ["ttc", "text-transform: capitalize"],
   ["ttu", "text-transform: uppercase"],
   ["ttl", "text-transform: lowercase"],
@@ -341,7 +341,7 @@ const responsiveNames = new Set([
   // opacity
   "opc0", "opc25", "opc5", "opc75", "opc1",
   // text
-  "tac", "tal", "tar", "ttc", "ttu", "ttl", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
+  "tac", "tas", "tae", "ttc", "ttu", "ttl", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
   // sizing
   "wimax", "wauto", "hemax", "heauto", "mnwi0", "mnhe0", "mxwipr100", "hepr100", "str",
   // aspect ratio
