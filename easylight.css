@@ -261,6 +261,12 @@
 .tae {
   text-align: end;
 }
+.tal {
+  text-align: left;
+}
+.tar {
+  text-align: right;
+}
 .ttc {
   text-transform: capitalize;
 }
@@ -2084,6 +2090,12 @@
 .xl-tae {
   text-align: end;
 }
+.xl-tal {
+  text-align: left;
+}
+.xl-tar {
+  text-align: right;
+}
 .xl-ttc {
   text-transform: capitalize;
 }
@@ -3896,6 +3908,12 @@
 .md-tae {
   text-align: end;
 }
+.md-tal {
+  text-align: left;
+}
+.md-tar {
+  text-align: right;
+}
 .md-ttc {
   text-transform: capitalize;
 }
@@ -5707,6 +5725,12 @@
 }
 .sm-tae {
   text-align: end;
+}
+.sm-tal {
+  text-align: left;
+}
+.sm-tar {
+  text-align: right;
 }
 .sm-ttc {
   text-transform: capitalize;
