@@ -1893,89 +1893,131 @@
 .ws8 {
   word-spacing: 8px;
 }
-.brd01 {
-  border: solid 0.1rem var(--border-color, currentColor);
+.brd1 {
+  border: solid 1px var(--border-color, currentColor);
 }
-.brdy01 {
-  border-block: solid 0.1rem var(--border-color, currentColor);
+.brdy1 {
+  border-block: solid 1px var(--border-color, currentColor);
 }
-.brdx01 {
-  border-inline: solid 0.1rem var(--border-color, currentColor);
+.brdx1 {
+  border-inline: solid 1px var(--border-color, currentColor);
 }
-.brdt01 {
-  border-block-start: solid 0.1rem var(--border-color, currentColor);
+.brdt1 {
+  border-block-start: solid 1px var(--border-color, currentColor);
 }
-.brdb01 {
-  border-block-end: solid 0.1rem var(--border-color, currentColor);
+.brdb1 {
+  border-block-end: solid 1px var(--border-color, currentColor);
 }
-.brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color, currentColor);
+.brdl1 {
+  border-inline-start: solid 1px var(--border-color, currentColor);
 }
-.brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color, currentColor);
+.brdr1 {
+  border-inline-end: solid 1px var(--border-color, currentColor);
 }
-.brd02 {
-  border: solid 0.2rem var(--border-color, currentColor);
+.brd2 {
+  border: solid 2px var(--border-color, currentColor);
 }
-.brdy02 {
-  border-block: solid 0.2rem var(--border-color, currentColor);
+.brdy2 {
+  border-block: solid 2px var(--border-color, currentColor);
 }
-.brdx02 {
-  border-inline: solid 0.2rem var(--border-color, currentColor);
+.brdx2 {
+  border-inline: solid 2px var(--border-color, currentColor);
 }
-.brdt02 {
-  border-block-start: solid 0.2rem var(--border-color, currentColor);
+.brdt2 {
+  border-block-start: solid 2px var(--border-color, currentColor);
 }
-.brdb02 {
-  border-block-end: solid 0.2rem var(--border-color, currentColor);
+.brdb2 {
+  border-block-end: solid 2px var(--border-color, currentColor);
 }
-.brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color, currentColor);
+.brdl2 {
+  border-inline-start: solid 2px var(--border-color, currentColor);
 }
-.brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color, currentColor);
+.brdr2 {
+  border-inline-end: solid 2px var(--border-color, currentColor);
 }
-.brd03 {
-  border: solid 0.3rem var(--border-color, currentColor);
+.brd3 {
+  border: solid 3px var(--border-color, currentColor);
 }
-.brdy03 {
-  border-block: solid 0.3rem var(--border-color, currentColor);
+.brdy3 {
+  border-block: solid 3px var(--border-color, currentColor);
 }
-.brdx03 {
-  border-inline: solid 0.3rem var(--border-color, currentColor);
+.brdx3 {
+  border-inline: solid 3px var(--border-color, currentColor);
 }
-.brdt03 {
-  border-block-start: solid 0.3rem var(--border-color, currentColor);
+.brdt3 {
+  border-block-start: solid 3px var(--border-color, currentColor);
 }
-.brdb03 {
-  border-block-end: solid 0.3rem var(--border-color, currentColor);
+.brdb3 {
+  border-block-end: solid 3px var(--border-color, currentColor);
 }
-.brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color, currentColor);
+.brdl3 {
+  border-inline-start: solid 3px var(--border-color, currentColor);
 }
-.brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color, currentColor);
+.brdr3 {
+  border-inline-end: solid 3px var(--border-color, currentColor);
 }
-.brd04 {
-  border: solid 0.4rem var(--border-color, currentColor);
+.brd4 {
+  border: solid 4px var(--border-color, currentColor);
 }
-.brdy04 {
-  border-block: solid 0.4rem var(--border-color, currentColor);
+.brdy4 {
+  border-block: solid 4px var(--border-color, currentColor);
 }
-.brdx04 {
-  border-inline: solid 0.4rem var(--border-color, currentColor);
+.brdx4 {
+  border-inline: solid 4px var(--border-color, currentColor);
 }
-.brdt04 {
-  border-block-start: solid 0.4rem var(--border-color, currentColor);
+.brdt4 {
+  border-block-start: solid 4px var(--border-color, currentColor);
 }
-.brdb04 {
-  border-block-end: solid 0.4rem var(--border-color, currentColor);
+.brdb4 {
+  border-block-end: solid 4px var(--border-color, currentColor);
 }
-.brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color, currentColor);
+.brdl4 {
+  border-inline-start: solid 4px var(--border-color, currentColor);
 }
-.brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color, currentColor);
+.brdr4 {
+  border-inline-end: solid 4px var(--border-color, currentColor);
+}
+.cl-blue {
+  color: var(--blue-color);
+}
+.bg-blue {
+  background-color: var(--blue-color);
+}
+.cl-red {
+  color: var(--red-color);
+}
+.bg-red {
+  background-color: var(--red-color);
+}
+.cl-green {
+  color: var(--green-color);
+}
+.bg-green {
+  background-color: var(--green-color);
+}
+.cl-dark {
+  color: var(--dark-color);
+}
+.bg-dark {
+  background-color: var(--dark-color);
+}
+.cl-light {
+  color: var(--light-color);
+}
+.bg-light {
+  background-color: var(--light-color);
+}
+.cl-primary {
+  color: var(--primary-color);
+}
+.bg-primary {
+  background-color: var(--primary-color);
+}
+.cl-secondary {
+  color: var(--secondary-color);
+}
+.bg-secondary {
+  background-color: var(--secondary-color);
 }
 .nott {
   text-transform: none;
@@ -2028,6 +2070,9 @@
 .nopr {
   padding-inline-end: unset;
 }
+.nocl {
+  color: unset;
+}
 .nobg {
   background: unset;
 }
@@ -2039,9 +2084,6 @@
 }
 .nobra {
   border-radius: unset;
-}
-.nowi {
-  width: unset;
 }
 .nowi {
   width: unset;
@@ -3950,89 +3992,131 @@
 .xl-ws8 {
   word-spacing: 8px;
 }
-.xl-brd01 {
-  border: solid 0.1rem var(--border-color, currentColor);
+.xl-brd1 {
+  border: solid 1px var(--border-color, currentColor);
 }
-.xl-brdy01 {
-  border-block: solid 0.1rem var(--border-color, currentColor);
+.xl-brdy1 {
+  border-block: solid 1px var(--border-color, currentColor);
 }
-.xl-brdx01 {
-  border-inline: solid 0.1rem var(--border-color, currentColor);
+.xl-brdx1 {
+  border-inline: solid 1px var(--border-color, currentColor);
 }
-.xl-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color, currentColor);
+.xl-brdt1 {
+  border-block-start: solid 1px var(--border-color, currentColor);
 }
-.xl-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color, currentColor);
+.xl-brdb1 {
+  border-block-end: solid 1px var(--border-color, currentColor);
 }
-.xl-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color, currentColor);
+.xl-brdl1 {
+  border-inline-start: solid 1px var(--border-color, currentColor);
 }
-.xl-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color, currentColor);
+.xl-brdr1 {
+  border-inline-end: solid 1px var(--border-color, currentColor);
 }
-.xl-brd02 {
-  border: solid 0.2rem var(--border-color, currentColor);
+.xl-brd2 {
+  border: solid 2px var(--border-color, currentColor);
 }
-.xl-brdy02 {
-  border-block: solid 0.2rem var(--border-color, currentColor);
+.xl-brdy2 {
+  border-block: solid 2px var(--border-color, currentColor);
 }
-.xl-brdx02 {
-  border-inline: solid 0.2rem var(--border-color, currentColor);
+.xl-brdx2 {
+  border-inline: solid 2px var(--border-color, currentColor);
 }
-.xl-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color, currentColor);
+.xl-brdt2 {
+  border-block-start: solid 2px var(--border-color, currentColor);
 }
-.xl-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color, currentColor);
+.xl-brdb2 {
+  border-block-end: solid 2px var(--border-color, currentColor);
 }
-.xl-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color, currentColor);
+.xl-brdl2 {
+  border-inline-start: solid 2px var(--border-color, currentColor);
 }
-.xl-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color, currentColor);
+.xl-brdr2 {
+  border-inline-end: solid 2px var(--border-color, currentColor);
 }
-.xl-brd03 {
-  border: solid 0.3rem var(--border-color, currentColor);
+.xl-brd3 {
+  border: solid 3px var(--border-color, currentColor);
 }
-.xl-brdy03 {
-  border-block: solid 0.3rem var(--border-color, currentColor);
+.xl-brdy3 {
+  border-block: solid 3px var(--border-color, currentColor);
 }
-.xl-brdx03 {
-  border-inline: solid 0.3rem var(--border-color, currentColor);
+.xl-brdx3 {
+  border-inline: solid 3px var(--border-color, currentColor);
 }
-.xl-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color, currentColor);
+.xl-brdt3 {
+  border-block-start: solid 3px var(--border-color, currentColor);
 }
-.xl-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color, currentColor);
+.xl-brdb3 {
+  border-block-end: solid 3px var(--border-color, currentColor);
 }
-.xl-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color, currentColor);
+.xl-brdl3 {
+  border-inline-start: solid 3px var(--border-color, currentColor);
 }
-.xl-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color, currentColor);
+.xl-brdr3 {
+  border-inline-end: solid 3px var(--border-color, currentColor);
 }
-.xl-brd04 {
-  border: solid 0.4rem var(--border-color, currentColor);
+.xl-brd4 {
+  border: solid 4px var(--border-color, currentColor);
 }
-.xl-brdy04 {
-  border-block: solid 0.4rem var(--border-color, currentColor);
+.xl-brdy4 {
+  border-block: solid 4px var(--border-color, currentColor);
 }
-.xl-brdx04 {
-  border-inline: solid 0.4rem var(--border-color, currentColor);
+.xl-brdx4 {
+  border-inline: solid 4px var(--border-color, currentColor);
 }
-.xl-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color, currentColor);
+.xl-brdt4 {
+  border-block-start: solid 4px var(--border-color, currentColor);
 }
-.xl-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color, currentColor);
+.xl-brdb4 {
+  border-block-end: solid 4px var(--border-color, currentColor);
 }
-.xl-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color, currentColor);
+.xl-brdl4 {
+  border-inline-start: solid 4px var(--border-color, currentColor);
 }
-.xl-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color, currentColor);
+.xl-brdr4 {
+  border-inline-end: solid 4px var(--border-color, currentColor);
+}
+.xl-cl-blue {
+  color: var(--blue-color);
+}
+.xl-bg-blue {
+  background-color: var(--blue-color);
+}
+.xl-cl-red {
+  color: var(--red-color);
+}
+.xl-bg-red {
+  background-color: var(--red-color);
+}
+.xl-cl-green {
+  color: var(--green-color);
+}
+.xl-bg-green {
+  background-color: var(--green-color);
+}
+.xl-cl-dark {
+  color: var(--dark-color);
+}
+.xl-bg-dark {
+  background-color: var(--dark-color);
+}
+.xl-cl-light {
+  color: var(--light-color);
+}
+.xl-bg-light {
+  background-color: var(--light-color);
+}
+.xl-cl-primary {
+  color: var(--primary-color);
+}
+.xl-bg-primary {
+  background-color: var(--primary-color);
+}
+.xl-cl-secondary {
+  color: var(--secondary-color);
+}
+.xl-bg-secondary {
+  background-color: var(--secondary-color);
 }
 .xl-nott {
   text-transform: none;
@@ -4085,6 +4169,9 @@
 .xl-nopr {
   padding-inline-end: unset;
 }
+.xl-nocl {
+  color: unset;
+}
 .xl-nobg {
   background: unset;
 }
@@ -4096,9 +4183,6 @@
 }
 .xl-nobra {
   border-radius: unset;
-}
-.xl-nowi {
-  width: unset;
 }
 .xl-nowi {
   width: unset;
@@ -6008,89 +6092,131 @@
 .md-ws8 {
   word-spacing: 8px;
 }
-.md-brd01 {
-  border: solid 0.1rem var(--border-color, currentColor);
+.md-brd1 {
+  border: solid 1px var(--border-color, currentColor);
 }
-.md-brdy01 {
-  border-block: solid 0.1rem var(--border-color, currentColor);
+.md-brdy1 {
+  border-block: solid 1px var(--border-color, currentColor);
 }
-.md-brdx01 {
-  border-inline: solid 0.1rem var(--border-color, currentColor);
+.md-brdx1 {
+  border-inline: solid 1px var(--border-color, currentColor);
 }
-.md-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color, currentColor);
+.md-brdt1 {
+  border-block-start: solid 1px var(--border-color, currentColor);
 }
-.md-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color, currentColor);
+.md-brdb1 {
+  border-block-end: solid 1px var(--border-color, currentColor);
 }
-.md-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color, currentColor);
+.md-brdl1 {
+  border-inline-start: solid 1px var(--border-color, currentColor);
 }
-.md-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color, currentColor);
+.md-brdr1 {
+  border-inline-end: solid 1px var(--border-color, currentColor);
 }
-.md-brd02 {
-  border: solid 0.2rem var(--border-color, currentColor);
+.md-brd2 {
+  border: solid 2px var(--border-color, currentColor);
 }
-.md-brdy02 {
-  border-block: solid 0.2rem var(--border-color, currentColor);
+.md-brdy2 {
+  border-block: solid 2px var(--border-color, currentColor);
 }
-.md-brdx02 {
-  border-inline: solid 0.2rem var(--border-color, currentColor);
+.md-brdx2 {
+  border-inline: solid 2px var(--border-color, currentColor);
 }
-.md-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color, currentColor);
+.md-brdt2 {
+  border-block-start: solid 2px var(--border-color, currentColor);
 }
-.md-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color, currentColor);
+.md-brdb2 {
+  border-block-end: solid 2px var(--border-color, currentColor);
 }
-.md-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color, currentColor);
+.md-brdl2 {
+  border-inline-start: solid 2px var(--border-color, currentColor);
 }
-.md-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color, currentColor);
+.md-brdr2 {
+  border-inline-end: solid 2px var(--border-color, currentColor);
 }
-.md-brd03 {
-  border: solid 0.3rem var(--border-color, currentColor);
+.md-brd3 {
+  border: solid 3px var(--border-color, currentColor);
 }
-.md-brdy03 {
-  border-block: solid 0.3rem var(--border-color, currentColor);
+.md-brdy3 {
+  border-block: solid 3px var(--border-color, currentColor);
 }
-.md-brdx03 {
-  border-inline: solid 0.3rem var(--border-color, currentColor);
+.md-brdx3 {
+  border-inline: solid 3px var(--border-color, currentColor);
 }
-.md-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color, currentColor);
+.md-brdt3 {
+  border-block-start: solid 3px var(--border-color, currentColor);
 }
-.md-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color, currentColor);
+.md-brdb3 {
+  border-block-end: solid 3px var(--border-color, currentColor);
 }
-.md-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color, currentColor);
+.md-brdl3 {
+  border-inline-start: solid 3px var(--border-color, currentColor);
 }
-.md-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color, currentColor);
+.md-brdr3 {
+  border-inline-end: solid 3px var(--border-color, currentColor);
 }
-.md-brd04 {
-  border: solid 0.4rem var(--border-color, currentColor);
+.md-brd4 {
+  border: solid 4px var(--border-color, currentColor);
 }
-.md-brdy04 {
-  border-block: solid 0.4rem var(--border-color, currentColor);
+.md-brdy4 {
+  border-block: solid 4px var(--border-color, currentColor);
 }
-.md-brdx04 {
-  border-inline: solid 0.4rem var(--border-color, currentColor);
+.md-brdx4 {
+  border-inline: solid 4px var(--border-color, currentColor);
 }
-.md-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color, currentColor);
+.md-brdt4 {
+  border-block-start: solid 4px var(--border-color, currentColor);
 }
-.md-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color, currentColor);
+.md-brdb4 {
+  border-block-end: solid 4px var(--border-color, currentColor);
 }
-.md-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color, currentColor);
+.md-brdl4 {
+  border-inline-start: solid 4px var(--border-color, currentColor);
 }
-.md-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color, currentColor);
+.md-brdr4 {
+  border-inline-end: solid 4px var(--border-color, currentColor);
+}
+.md-cl-blue {
+  color: var(--blue-color);
+}
+.md-bg-blue {
+  background-color: var(--blue-color);
+}
+.md-cl-red {
+  color: var(--red-color);
+}
+.md-bg-red {
+  background-color: var(--red-color);
+}
+.md-cl-green {
+  color: var(--green-color);
+}
+.md-bg-green {
+  background-color: var(--green-color);
+}
+.md-cl-dark {
+  color: var(--dark-color);
+}
+.md-bg-dark {
+  background-color: var(--dark-color);
+}
+.md-cl-light {
+  color: var(--light-color);
+}
+.md-bg-light {
+  background-color: var(--light-color);
+}
+.md-cl-primary {
+  color: var(--primary-color);
+}
+.md-bg-primary {
+  background-color: var(--primary-color);
+}
+.md-cl-secondary {
+  color: var(--secondary-color);
+}
+.md-bg-secondary {
+  background-color: var(--secondary-color);
 }
 .md-nott {
   text-transform: none;
@@ -6143,6 +6269,9 @@
 .md-nopr {
   padding-inline-end: unset;
 }
+.md-nocl {
+  color: unset;
+}
 .md-nobg {
   background: unset;
 }
@@ -6154,9 +6283,6 @@
 }
 .md-nobra {
   border-radius: unset;
-}
-.md-nowi {
-  width: unset;
 }
 .md-nowi {
   width: unset;
@@ -8066,89 +8192,131 @@
 .sm-ws8 {
   word-spacing: 8px;
 }
-.sm-brd01 {
-  border: solid 0.1rem var(--border-color, currentColor);
+.sm-brd1 {
+  border: solid 1px var(--border-color, currentColor);
 }
-.sm-brdy01 {
-  border-block: solid 0.1rem var(--border-color, currentColor);
+.sm-brdy1 {
+  border-block: solid 1px var(--border-color, currentColor);
 }
-.sm-brdx01 {
-  border-inline: solid 0.1rem var(--border-color, currentColor);
+.sm-brdx1 {
+  border-inline: solid 1px var(--border-color, currentColor);
 }
-.sm-brdt01 {
-  border-block-start: solid 0.1rem var(--border-color, currentColor);
+.sm-brdt1 {
+  border-block-start: solid 1px var(--border-color, currentColor);
 }
-.sm-brdb01 {
-  border-block-end: solid 0.1rem var(--border-color, currentColor);
+.sm-brdb1 {
+  border-block-end: solid 1px var(--border-color, currentColor);
 }
-.sm-brdl01 {
-  border-inline-start: solid 0.1rem var(--border-color, currentColor);
+.sm-brdl1 {
+  border-inline-start: solid 1px var(--border-color, currentColor);
 }
-.sm-brdr01 {
-  border-inline-end: solid 0.1rem var(--border-color, currentColor);
+.sm-brdr1 {
+  border-inline-end: solid 1px var(--border-color, currentColor);
 }
-.sm-brd02 {
-  border: solid 0.2rem var(--border-color, currentColor);
+.sm-brd2 {
+  border: solid 2px var(--border-color, currentColor);
 }
-.sm-brdy02 {
-  border-block: solid 0.2rem var(--border-color, currentColor);
+.sm-brdy2 {
+  border-block: solid 2px var(--border-color, currentColor);
 }
-.sm-brdx02 {
-  border-inline: solid 0.2rem var(--border-color, currentColor);
+.sm-brdx2 {
+  border-inline: solid 2px var(--border-color, currentColor);
 }
-.sm-brdt02 {
-  border-block-start: solid 0.2rem var(--border-color, currentColor);
+.sm-brdt2 {
+  border-block-start: solid 2px var(--border-color, currentColor);
 }
-.sm-brdb02 {
-  border-block-end: solid 0.2rem var(--border-color, currentColor);
+.sm-brdb2 {
+  border-block-end: solid 2px var(--border-color, currentColor);
 }
-.sm-brdl02 {
-  border-inline-start: solid 0.2rem var(--border-color, currentColor);
+.sm-brdl2 {
+  border-inline-start: solid 2px var(--border-color, currentColor);
 }
-.sm-brdr02 {
-  border-inline-end: solid 0.2rem var(--border-color, currentColor);
+.sm-brdr2 {
+  border-inline-end: solid 2px var(--border-color, currentColor);
 }
-.sm-brd03 {
-  border: solid 0.3rem var(--border-color, currentColor);
+.sm-brd3 {
+  border: solid 3px var(--border-color, currentColor);
 }
-.sm-brdy03 {
-  border-block: solid 0.3rem var(--border-color, currentColor);
+.sm-brdy3 {
+  border-block: solid 3px var(--border-color, currentColor);
 }
-.sm-brdx03 {
-  border-inline: solid 0.3rem var(--border-color, currentColor);
+.sm-brdx3 {
+  border-inline: solid 3px var(--border-color, currentColor);
 }
-.sm-brdt03 {
-  border-block-start: solid 0.3rem var(--border-color, currentColor);
+.sm-brdt3 {
+  border-block-start: solid 3px var(--border-color, currentColor);
 }
-.sm-brdb03 {
-  border-block-end: solid 0.3rem var(--border-color, currentColor);
+.sm-brdb3 {
+  border-block-end: solid 3px var(--border-color, currentColor);
 }
-.sm-brdl03 {
-  border-inline-start: solid 0.3rem var(--border-color, currentColor);
+.sm-brdl3 {
+  border-inline-start: solid 3px var(--border-color, currentColor);
 }
-.sm-brdr03 {
-  border-inline-end: solid 0.3rem var(--border-color, currentColor);
+.sm-brdr3 {
+  border-inline-end: solid 3px var(--border-color, currentColor);
 }
-.sm-brd04 {
-  border: solid 0.4rem var(--border-color, currentColor);
+.sm-brd4 {
+  border: solid 4px var(--border-color, currentColor);
 }
-.sm-brdy04 {
-  border-block: solid 0.4rem var(--border-color, currentColor);
+.sm-brdy4 {
+  border-block: solid 4px var(--border-color, currentColor);
 }
-.sm-brdx04 {
-  border-inline: solid 0.4rem var(--border-color, currentColor);
+.sm-brdx4 {
+  border-inline: solid 4px var(--border-color, currentColor);
 }
-.sm-brdt04 {
-  border-block-start: solid 0.4rem var(--border-color, currentColor);
+.sm-brdt4 {
+  border-block-start: solid 4px var(--border-color, currentColor);
 }
-.sm-brdb04 {
-  border-block-end: solid 0.4rem var(--border-color, currentColor);
+.sm-brdb4 {
+  border-block-end: solid 4px var(--border-color, currentColor);
 }
-.sm-brdl04 {
-  border-inline-start: solid 0.4rem var(--border-color, currentColor);
+.sm-brdl4 {
+  border-inline-start: solid 4px var(--border-color, currentColor);
 }
-.sm-brdr04 {
-  border-inline-end: solid 0.4rem var(--border-color, currentColor);
+.sm-brdr4 {
+  border-inline-end: solid 4px var(--border-color, currentColor);
+}
+.sm-cl-blue {
+  color: var(--blue-color);
+}
+.sm-bg-blue {
+  background-color: var(--blue-color);
+}
+.sm-cl-red {
+  color: var(--red-color);
+}
+.sm-bg-red {
+  background-color: var(--red-color);
+}
+.sm-cl-green {
+  color: var(--green-color);
+}
+.sm-bg-green {
+  background-color: var(--green-color);
+}
+.sm-cl-dark {
+  color: var(--dark-color);
+}
+.sm-bg-dark {
+  background-color: var(--dark-color);
+}
+.sm-cl-light {
+  color: var(--light-color);
+}
+.sm-bg-light {
+  background-color: var(--light-color);
+}
+.sm-cl-primary {
+  color: var(--primary-color);
+}
+.sm-bg-primary {
+  background-color: var(--primary-color);
+}
+.sm-cl-secondary {
+  color: var(--secondary-color);
+}
+.sm-bg-secondary {
+  background-color: var(--secondary-color);
 }
 .sm-nott {
   text-transform: none;
@@ -8201,6 +8369,9 @@
 .sm-nopr {
   padding-inline-end: unset;
 }
+.sm-nocl {
+  color: unset;
+}
 .sm-nobg {
   background: unset;
 }
@@ -8212,9 +8383,6 @@
 }
 .sm-nobra {
   border-radius: unset;
-}
-.sm-nowi {
-  width: unset;
 }
 .sm-nowi {
   width: unset;

@@ -272,8 +272,8 @@ for (let i = 1; i <= 8; i++) {
 }
 
 const borderRules = [];
-for (const n of ["01", "02", "03", "04"]) {
-  const w = { "01": "0.1rem", "02": "0.2rem", "03": "0.3rem", "04": "0.4rem" }[n];
+for (const n of ["1", "2", "3", "4"]) {
+  const w = { "1": "1px", "2": "2px", "3": "3px", "4": "4px" }[n];
   const b = `solid ${w} var(--border-color, currentColor)`;
   borderRules.push([`brd${n}`, `border: ${b}`]);
   borderRules.push([`brdy${n}`, `border-block: ${b}`]);
@@ -283,6 +283,23 @@ for (const n of ["01", "02", "03", "04"]) {
   borderRules.push([`brdl${n}`, `border-inline-start: ${b}`]);
   borderRules.push([`brdr${n}`, `border-inline-end: ${b}`]);
 }
+
+const colors = [
+  "blue",
+  "red",
+  "green",
+  "dark",
+  "light",
+  "primary",
+  "secondary",
+];
+
+const colorRules = [];
+for (const name of colors) {
+  colorRules.push([`cl-${name}`, `color: var(--${name}-color)`]);
+  colorRules.push([`bg-${name}`, `background-color: var(--${name}-color)`]);
+}
+
 
 // Resets are emitted last so they win at equal specificity over any value-setting utility.
 const resetRules = [
@@ -303,11 +320,11 @@ const resetRules = [
   ["nopb", "padding-block-end: unset"],
   ["nopl", "padding-inline-start: unset"],
   ["nopr", "padding-inline-end: unset"],
+  ["nocl", "color: unset"],
   ["nobg", "background: unset"],
   ["nobgc", "background-color: unset"],
   ["nobrd", "border: unset"],
   ["nobra", "border-radius: unset"],
-  ["nowi", "width: unset"],
   ["nowi", "width: unset"],
   ["nomaxwi", "max-width: unset"],
   ["nominwi", "min-width: unset"],
@@ -334,6 +351,7 @@ const allRules = [
   ...fzRules,
   ...trackingRules,
   ...borderRules,
+  ...colorRules,
   ...resetRules,
 ];
 
@@ -363,7 +381,7 @@ const responsiveNames = new Set([
 ]);
 
 // also make all spacing, gap, size, dvh, font-size, line-height, tracking, border, reset responsive
-for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...resetRules]) {
+for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...colorRules, ...resetRules]) {
   responsiveNames.add(name);
 }
 

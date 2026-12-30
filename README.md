@@ -33,11 +33,11 @@ createApp(App).use(router).mount('#app')
 A simple contact form using `easylightcss` classes:
 
 ```html
-<form class="brd01 pa1 df fxdc gp1">
+<form class="brd1 pa1 df fxdc gp1">
   <p>Example</p>
-  <input type="text" class="brd01 pa05">
-  <input type="text" class="brd01 pa05">
-  <textarea class="brd01 pa05"></textarea>
+  <input type="text" class="brd1 pa05">
+  <input type="text" class="brd1 pa05">
+  <textarea class="brd1 pa05"></textarea>
   <button class="cta-btn pa05 wimax fz1 notallowed ttu">Send</button>
 </form>
 ```
