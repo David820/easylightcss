@@ -2019,6 +2019,18 @@
 .bg-secondary {
   background-color: var(--secondary-color);
 }
+.ftt {
+  font-family: var(--font-title);
+}
+.ftb {
+  font-family: var(--font-bold);
+}
+.ftn {
+  font-family: var(--font-normal);
+}
+.ftl {
+  font-family: var(--font-light);
+}
 .nott {
   text-transform: none;
 }
@@ -2120,6 +2132,9 @@
 }
 .nobrdy {
   border-block: unset;
+}
+.noft {
+  font-family: unset;
 }
 
 @media (max-width: 1480px) {
@@ -4118,6 +4133,18 @@
 .xl-bg-secondary {
   background-color: var(--secondary-color);
 }
+.xl-ftt {
+  font-family: var(--font-title);
+}
+.xl-ftb {
+  font-family: var(--font-bold);
+}
+.xl-ftn {
+  font-family: var(--font-normal);
+}
+.xl-ftl {
+  font-family: var(--font-light);
+}
 .xl-nott {
   text-transform: none;
 }
@@ -4219,6 +4246,9 @@
 }
 .xl-nobrdy {
   border-block: unset;
+}
+.xl-noft {
+  font-family: unset;
 }
 }
 
@@ -6218,6 +6248,18 @@
 .md-bg-secondary {
   background-color: var(--secondary-color);
 }
+.md-ftt {
+  font-family: var(--font-title);
+}
+.md-ftb {
+  font-family: var(--font-bold);
+}
+.md-ftn {
+  font-family: var(--font-normal);
+}
+.md-ftl {
+  font-family: var(--font-light);
+}
 .md-nott {
   text-transform: none;
 }
@@ -6319,6 +6361,9 @@
 }
 .md-nobrdy {
   border-block: unset;
+}
+.md-noft {
+  font-family: unset;
 }
 }
 
@@ -8318,6 +8363,18 @@
 .sm-bg-secondary {
   background-color: var(--secondary-color);
 }
+.sm-ftt {
+  font-family: var(--font-title);
+}
+.sm-ftb {
+  font-family: var(--font-bold);
+}
+.sm-ftn {
+  font-family: var(--font-normal);
+}
+.sm-ftl {
+  font-family: var(--font-light);
+}
 .sm-nott {
   text-transform: none;
 }
@@ -8419,5 +8476,8 @@
 }
 .sm-nobrdy {
   border-block: unset;
+}
+.sm-noft {
+  font-family: unset;
 }
 }

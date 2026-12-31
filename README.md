@@ -44,6 +44,28 @@ A simple contact form using `easylightcss` classes:
 
 > **Note:** The `.cta-btn` class is not provided by `easylightcss`. Add it to your own `style.css` to customize the button appearance.
 
+## Font utilities
+
+Define your font variables in your own CSS, then apply the matching utility classes:
+
+```css
+:root {
+  --font-title: "My Title Font", serif;
+  --font-bold: "My Bold Font", sans-serif;
+  --font-normal: "My Normal Font", sans-serif;
+  --font-light: "My Light Font", sans-serif;
+}
+```
+
+```html
+<h1 class="ftt">Title</h1>
+<p class="ftn">Body text</p>
+<strong class="ftb">Bold text</strong>
+```
+
+Available classes: `ftt` (title), `ftb` (bold), `ftn` (normal), `ftl` (light).  
+Reset with `noft` (`font-family: unset`). Responsive prefixes are available (e.g. `sm-ftt`, `sm-noft`).
+
 ## Responsive breakpoints
 
 Breakpoints are **desktop-first** (`max-width`). Base classes target large screens, and prefixed classes override them below a given width.

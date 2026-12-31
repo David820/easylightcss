@@ -300,6 +300,13 @@ for (const name of colors) {
   colorRules.push([`bg-${name}`, `background-color: var(--${name}-color)`]);
 }
 
+const fonts = [
+  ["ftt", "title"],
+  ["ftb", "bold"],
+  ["ftn", "normal"],
+  ["ftl", "light"],
+];
+const fontRules = fonts.map(([className, name]) => [className, `font-family: var(--font-${name})`]);
 
 // Resets are emitted last so they win at equal specificity over any value-setting utility.
 const resetRules = [
@@ -337,6 +344,7 @@ const resetRules = [
   ["nobrdr", "border-inline-end: unset"],
   ["nobrdx", "border-inline: unset"],
   ["nobrdy", "border-block: unset"],
+  ["noft", "font-family: unset"]
 ];
 
 const allRules = [
@@ -352,6 +360,7 @@ const allRules = [
   ...trackingRules,
   ...borderRules,
   ...colorRules,
+  ...fontRules,
   ...resetRules,
 ];
 
@@ -381,7 +390,7 @@ const responsiveNames = new Set([
 ]);
 
 // also make all spacing, gap, size, dvh, font-size, line-height, tracking, border, reset responsive
-for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...colorRules, ...resetRules]) {
+for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...colorRules, ...fontRules, ...resetRules]) {
   responsiveNames.add(name);
 }
 
