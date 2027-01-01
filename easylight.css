@@ -1848,74 +1848,98 @@
 .ls1 {
   letter-spacing: 1px;
 }
-.ws1 {
-  word-spacing: 1px;
+.ws01 {
+  word-spacing: 0.1em;
 }
 .ls2 {
   letter-spacing: 2px;
 }
-.ws2 {
-  word-spacing: 2px;
+.ws02 {
+  word-spacing: 0.2em;
 }
 .ls3 {
   letter-spacing: 3px;
 }
-.ws3 {
-  word-spacing: 3px;
+.ws03 {
+  word-spacing: 0.3em;
 }
 .ls4 {
   letter-spacing: 4px;
 }
-.ws4 {
-  word-spacing: 4px;
+.ws04 {
+  word-spacing: 0.4em;
 }
 .ls5 {
   letter-spacing: 5px;
 }
-.ws5 {
-  word-spacing: 5px;
+.ws05 {
+  word-spacing: 0.5em;
 }
 .ls6 {
   letter-spacing: 6px;
 }
-.ws6 {
-  word-spacing: 6px;
+.ws06 {
+  word-spacing: 0.6em;
 }
 .ls7 {
   letter-spacing: 7px;
 }
-.ws7 {
-  word-spacing: 7px;
+.ws07 {
+  word-spacing: 0.7em;
 }
 .ls8 {
   letter-spacing: 8px;
 }
-.ws8 {
-  word-spacing: 8px;
+.ws08 {
+  word-spacing: 0.8em;
 }
 .ls-1 {
   letter-spacing: -1px;
 }
+.ws-01 {
+  word-spacing: -0.1em;
+}
 .ls-2 {
   letter-spacing: -2px;
+}
+.ws-02 {
+  word-spacing: -0.2em;
 }
 .ls-3 {
   letter-spacing: -3px;
 }
+.ws-03 {
+  word-spacing: -0.3em;
+}
 .ls-4 {
   letter-spacing: -4px;
+}
+.ws-04 {
+  word-spacing: -0.4em;
 }
 .ls-5 {
   letter-spacing: -5px;
 }
+.ws-05 {
+  word-spacing: -0.5em;
+}
 .ls-6 {
   letter-spacing: -6px;
+}
+.ws-06 {
+  word-spacing: -0.6em;
 }
 .ls-7 {
   letter-spacing: -7px;
 }
+.ws-07 {
+  word-spacing: -0.7em;
+}
 .ls-8 {
   letter-spacing: -8px;
+}
+.ws-08 {
+  word-spacing: -0.8em;
 }
 .brd1 {
   border: solid 1px var(--border-color, currentColor);
@@ -2060,6 +2084,9 @@
 }
 .nols {
   letter-spacing: normal;
+}
+.nows {
+  word-spacing: normal;
 }
 .noasra {
   aspect-ratio: unset;
@@ -3989,74 +4016,98 @@
 .xl-ls1 {
   letter-spacing: 1px;
 }
-.xl-ws1 {
-  word-spacing: 1px;
+.xl-ws01 {
+  word-spacing: 0.1em;
 }
 .xl-ls2 {
   letter-spacing: 2px;
 }
-.xl-ws2 {
-  word-spacing: 2px;
+.xl-ws02 {
+  word-spacing: 0.2em;
 }
 .xl-ls3 {
   letter-spacing: 3px;
 }
-.xl-ws3 {
-  word-spacing: 3px;
+.xl-ws03 {
+  word-spacing: 0.3em;
 }
 .xl-ls4 {
   letter-spacing: 4px;
 }
-.xl-ws4 {
-  word-spacing: 4px;
+.xl-ws04 {
+  word-spacing: 0.4em;
 }
 .xl-ls5 {
   letter-spacing: 5px;
 }
-.xl-ws5 {
-  word-spacing: 5px;
+.xl-ws05 {
+  word-spacing: 0.5em;
 }
 .xl-ls6 {
   letter-spacing: 6px;
 }
-.xl-ws6 {
-  word-spacing: 6px;
+.xl-ws06 {
+  word-spacing: 0.6em;
 }
 .xl-ls7 {
   letter-spacing: 7px;
 }
-.xl-ws7 {
-  word-spacing: 7px;
+.xl-ws07 {
+  word-spacing: 0.7em;
 }
 .xl-ls8 {
   letter-spacing: 8px;
 }
-.xl-ws8 {
-  word-spacing: 8px;
+.xl-ws08 {
+  word-spacing: 0.8em;
 }
 .xl-ls-1 {
   letter-spacing: -1px;
 }
+.xl-ws-01 {
+  word-spacing: -0.1em;
+}
 .xl-ls-2 {
   letter-spacing: -2px;
+}
+.xl-ws-02 {
+  word-spacing: -0.2em;
 }
 .xl-ls-3 {
   letter-spacing: -3px;
 }
+.xl-ws-03 {
+  word-spacing: -0.3em;
+}
 .xl-ls-4 {
   letter-spacing: -4px;
+}
+.xl-ws-04 {
+  word-spacing: -0.4em;
 }
 .xl-ls-5 {
   letter-spacing: -5px;
 }
+.xl-ws-05 {
+  word-spacing: -0.5em;
+}
 .xl-ls-6 {
   letter-spacing: -6px;
+}
+.xl-ws-06 {
+  word-spacing: -0.6em;
 }
 .xl-ls-7 {
   letter-spacing: -7px;
 }
+.xl-ws-07 {
+  word-spacing: -0.7em;
+}
 .xl-ls-8 {
   letter-spacing: -8px;
+}
+.xl-ws-08 {
+  word-spacing: -0.8em;
 }
 .xl-brd1 {
   border: solid 1px var(--border-color, currentColor);
@@ -4201,6 +4252,9 @@
 }
 .xl-nols {
   letter-spacing: normal;
+}
+.xl-nows {
+  word-spacing: normal;
 }
 .xl-noasra {
   aspect-ratio: unset;
@@ -6131,74 +6185,98 @@
 .md-ls1 {
   letter-spacing: 1px;
 }
-.md-ws1 {
-  word-spacing: 1px;
+.md-ws01 {
+  word-spacing: 0.1em;
 }
 .md-ls2 {
   letter-spacing: 2px;
 }
-.md-ws2 {
-  word-spacing: 2px;
+.md-ws02 {
+  word-spacing: 0.2em;
 }
 .md-ls3 {
   letter-spacing: 3px;
 }
-.md-ws3 {
-  word-spacing: 3px;
+.md-ws03 {
+  word-spacing: 0.3em;
 }
 .md-ls4 {
   letter-spacing: 4px;
 }
-.md-ws4 {
-  word-spacing: 4px;
+.md-ws04 {
+  word-spacing: 0.4em;
 }
 .md-ls5 {
   letter-spacing: 5px;
 }
-.md-ws5 {
-  word-spacing: 5px;
+.md-ws05 {
+  word-spacing: 0.5em;
 }
 .md-ls6 {
   letter-spacing: 6px;
 }
-.md-ws6 {
-  word-spacing: 6px;
+.md-ws06 {
+  word-spacing: 0.6em;
 }
 .md-ls7 {
   letter-spacing: 7px;
 }
-.md-ws7 {
-  word-spacing: 7px;
+.md-ws07 {
+  word-spacing: 0.7em;
 }
 .md-ls8 {
   letter-spacing: 8px;
 }
-.md-ws8 {
-  word-spacing: 8px;
+.md-ws08 {
+  word-spacing: 0.8em;
 }
 .md-ls-1 {
   letter-spacing: -1px;
 }
+.md-ws-01 {
+  word-spacing: -0.1em;
+}
 .md-ls-2 {
   letter-spacing: -2px;
+}
+.md-ws-02 {
+  word-spacing: -0.2em;
 }
 .md-ls-3 {
   letter-spacing: -3px;
 }
+.md-ws-03 {
+  word-spacing: -0.3em;
+}
 .md-ls-4 {
   letter-spacing: -4px;
+}
+.md-ws-04 {
+  word-spacing: -0.4em;
 }
 .md-ls-5 {
   letter-spacing: -5px;
 }
+.md-ws-05 {
+  word-spacing: -0.5em;
+}
 .md-ls-6 {
   letter-spacing: -6px;
+}
+.md-ws-06 {
+  word-spacing: -0.6em;
 }
 .md-ls-7 {
   letter-spacing: -7px;
 }
+.md-ws-07 {
+  word-spacing: -0.7em;
+}
 .md-ls-8 {
   letter-spacing: -8px;
+}
+.md-ws-08 {
+  word-spacing: -0.8em;
 }
 .md-brd1 {
   border: solid 1px var(--border-color, currentColor);
@@ -6343,6 +6421,9 @@
 }
 .md-nols {
   letter-spacing: normal;
+}
+.md-nows {
+  word-spacing: normal;
 }
 .md-noasra {
   aspect-ratio: unset;
@@ -8273,74 +8354,98 @@
 .sm-ls1 {
   letter-spacing: 1px;
 }
-.sm-ws1 {
-  word-spacing: 1px;
+.sm-ws01 {
+  word-spacing: 0.1em;
 }
 .sm-ls2 {
   letter-spacing: 2px;
 }
-.sm-ws2 {
-  word-spacing: 2px;
+.sm-ws02 {
+  word-spacing: 0.2em;
 }
 .sm-ls3 {
   letter-spacing: 3px;
 }
-.sm-ws3 {
-  word-spacing: 3px;
+.sm-ws03 {
+  word-spacing: 0.3em;
 }
 .sm-ls4 {
   letter-spacing: 4px;
 }
-.sm-ws4 {
-  word-spacing: 4px;
+.sm-ws04 {
+  word-spacing: 0.4em;
 }
 .sm-ls5 {
   letter-spacing: 5px;
 }
-.sm-ws5 {
-  word-spacing: 5px;
+.sm-ws05 {
+  word-spacing: 0.5em;
 }
 .sm-ls6 {
   letter-spacing: 6px;
 }
-.sm-ws6 {
-  word-spacing: 6px;
+.sm-ws06 {
+  word-spacing: 0.6em;
 }
 .sm-ls7 {
   letter-spacing: 7px;
 }
-.sm-ws7 {
-  word-spacing: 7px;
+.sm-ws07 {
+  word-spacing: 0.7em;
 }
 .sm-ls8 {
   letter-spacing: 8px;
 }
-.sm-ws8 {
-  word-spacing: 8px;
+.sm-ws08 {
+  word-spacing: 0.8em;
 }
 .sm-ls-1 {
   letter-spacing: -1px;
 }
+.sm-ws-01 {
+  word-spacing: -0.1em;
+}
 .sm-ls-2 {
   letter-spacing: -2px;
+}
+.sm-ws-02 {
+  word-spacing: -0.2em;
 }
 .sm-ls-3 {
   letter-spacing: -3px;
 }
+.sm-ws-03 {
+  word-spacing: -0.3em;
+}
 .sm-ls-4 {
   letter-spacing: -4px;
+}
+.sm-ws-04 {
+  word-spacing: -0.4em;
 }
 .sm-ls-5 {
   letter-spacing: -5px;
 }
+.sm-ws-05 {
+  word-spacing: -0.5em;
+}
 .sm-ls-6 {
   letter-spacing: -6px;
+}
+.sm-ws-06 {
+  word-spacing: -0.6em;
 }
 .sm-ls-7 {
   letter-spacing: -7px;
 }
+.sm-ws-07 {
+  word-spacing: -0.7em;
+}
 .sm-ls-8 {
   letter-spacing: -8px;
+}
+.sm-ws-08 {
+  word-spacing: -0.8em;
 }
 .sm-brd1 {
   border: solid 1px var(--border-color, currentColor);
@@ -8485,6 +8590,9 @@
 }
 .sm-nols {
   letter-spacing: normal;
+}
+.sm-nows {
+  word-spacing: normal;
 }
 .sm-noasra {
   aspect-ratio: unset;

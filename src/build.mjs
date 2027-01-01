@@ -5,17 +5,15 @@ import { dirname, join } from "node:path";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outFile = join(root, "easylight.css");
 
-// Breakpoints (desktop-first, max-width). Order matters: sm must be last so it wins on small screens.
 const breakpoints = {
-  xl: 1480, // laptop and below
-  md: 1080, // tablet and below
-  sm: 720,  // mobile and below
+  xl: 1480, 
+  md: 1080, 
+  sm: 720, 
 };
 const mediaQuery = (px) => `(max-width: ${px}px)`;
 
-// [className, declarations]
 const utilities = [
-  // text / misc
+
   ["fwba", "flex-wrap: balance"],
   ["fwwr", "flex-wrap: wrap-reverse"],
   ["nowrap", "flex-wrap: nowrap"],
@@ -37,19 +35,16 @@ const utilities = [
   ["notallowed", "cursor: not-allowed"],
   ["grab", "cursor: grab"],
 
-  // inset
   ["top", "inset-block-start: 0"],
   ["bottom", "inset-block-end: 0"],
   ["right", "inset-inline-end: 0"],
   ["left", "inset-inline-start: 0"],
   ["ins0", "inset: 0"],
 
-  // z-index
   ["zi9", "z-index: 9"],
   ["zi99", "z-index: 99"],
   ["zi999", "z-index: 999"],
 
-  // display
   ["df", "display: flex"],
   ["db", "display: block"],
   ["dg", "display: grid"],
@@ -58,7 +53,6 @@ const utilities = [
   ["dib", "display: inline-block"],
   ["dif", "display: inline-flex"],
 
-  // grid
   ["gtc1", "grid-template-columns: repeat(1, 1fr)"],
   ["gtc2", "grid-template-columns: repeat(2, 1fr)"],
   ["gtc3", "grid-template-columns: repeat(3, 1fr)"],
@@ -66,7 +60,6 @@ const utilities = [
   ["gtc5", "grid-template-columns: repeat(5, 1fr)"],
   ["gtc6", "grid-template-columns: repeat(6, 1fr)"],
 
-  // place / align / justify
   ["pic", "place-items: center"],
   ["pis", "place-items: start"],
   ["pie", "place-items: end"],
@@ -100,7 +93,6 @@ const utilities = [
   ["aib", "align-items: baseline"],
   ["ais", "align-items: stretch"],
 
-  // position
   ["por", "position: relative"],
   ["poa", "position: absolute"],
   ["pof", "position: fixed"],
@@ -108,14 +100,12 @@ const utilities = [
   ["poa-center", "position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%)"],
   ["pof-center", "position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%)"],
 
-  // opacity
   ["opc0", "opacity: 0"],
   ["opc25", "opacity: 0.25"],
   ["opc5", "opacity: 0.5"],
   ["opc75", "opacity: 0.75"],
   ["opc1", "opacity: 1"],
 
-  // text
   ["tac", "text-align: center"],
   ["tas", "text-align: start"],
   ["tae", "text-align: end"],
@@ -125,13 +115,10 @@ const utilities = [
   ["ttu", "text-transform: uppercase"],
   ["ttl", "text-transform: lowercase"],
 
-
-  // aspect ratio
   ["asra11", "aspect-ratio: 1/1"],
   ["asra23", "aspect-ratio: 2/3"],
   ["asra169", "aspect-ratio: 16/9"],
 
-  // sizing helpers
   ["wimax", "width: max-content"],
   ["wauto", "width: auto"],
   ["hemax", "height: max-content"],
@@ -141,8 +128,6 @@ const utilities = [
   ["mxwipr100", "max-width: 100%"],
   ["hepr100", "height: 100%"],
 
-
-  // overflow
   ["ofh", "overflow: hidden"],
   ["ofa", "overflow: auto"],
   ["ofv", "overflow: visible"],
@@ -151,8 +136,6 @@ const utilities = [
   ["ofxh", "overflow-x: hidden"],
   ["ofyh", "overflow-y: hidden"],
 
-
-  // radius
   ["bra05", "border-radius: 0.5rem"],
   ["bra1", "border-radius: 1rem"],
   ["bra15", "border-radius: 1.5rem"],
@@ -162,7 +145,6 @@ const utilities = [
   ["bra16", "border-radius: 16px"],
   ["brmax", "border-radius: 99rem"],
 
-  // misc
   ["squircle", "corner-shape: squircle"],
   ["bevel", "corner-shape: bevel"],
   ["scoop", "corner-shape: scoop"],
@@ -268,10 +250,11 @@ const fzRules = [
 const trackingRules = [];
 for (let i = 1; i <= 8; i++) {
   trackingRules.push([`ls${i}`, `letter-spacing: ${i}px`]);
-  trackingRules.push([`ws${i}`, `word-spacing: ${i}px`]);
+  trackingRules.push([`ws0${i}`, `word-spacing: 0.${i}em`]);
 }
 for (let i = 1; i <= 8; i++) {
   trackingRules.push([`ls-${i}`, `letter-spacing: -${i}px`]);
+  trackingRules.push([`ws-0${i}`, `word-spacing: -0.${i}em`]);
 }
 
 const borderRules = [];
@@ -311,10 +294,10 @@ const fonts = [
 ];
 const fontRules = fonts.map(([className, name]) => [className, `font-family: var(--font-${name})`]);
 
-// Resets are emitted last so they win at equal specificity over any value-setting utility.
 const resetRules = [
   ["nott", "text-transform: none"],
   ["nols", "letter-spacing: normal"],
+  ["nows", "word-spacing: normal"],
   ["noasra", "aspect-ratio: unset"],
   ["nogp", "gap: unset"],
   ["noma", "margin: unset"],
@@ -368,32 +351,21 @@ const allRules = [
   ...resetRules,
 ];
 
-// Classes that get responsive variants (prefixed sm-/md-/xl-).
-// Keep it focused: layout, spacing, sizing, text alignment/size, overflow, position, visibility.
 const responsiveNames = new Set([
-  // display/layout
   "df", "db", "dg", "dn", "di", "dib", "dif", "gtc1", "gtc2", "gtc3", "gtc4", "gtc5", "gtc6",
   "fxdc", "fxcr", "row", "rowrev", "fxwp", "fwwr", "nowrap", "fwba", "nofgr", "fgr1", "nofsh", "fsh1",
   "jcc", "jcfs", "jcfe", "jcsb", "jcsa", "jcse", "jsc", "jsfs", "jsfe",
   "asc", "asfs", "asfe", "flx1", "noflx", "aic", "aifs", "aife", "aib", "ais",
   "pic", "pis", "pie", "pistr", "ofh", "ofa", "ofv", "ofya", "ofxa", "ofxh", "ofyh",
-  // position
   "por", "poa", "pof", "pos", "poa-center", "pof-center", "top", "bottom", "right", "left", "ins0",
-  // opacity
   "opc0", "opc25", "opc5", "opc75", "opc1",
-  // text
   "tac", "tas", "tae", "tal", "tar", "ttc", "ttu", "ttl", "toe", "wsno", "wsnormal", "break-all", "wbnormal", "tdn", "tdu", "usn",
-  // sizing
   "wimax", "wauto", "hemax", "heauto", "mnwi0", "mnhe0", "mxwipr100", "hepr100", "str",
-  // aspect ratio
   "asra11", "asra23", "asra169",
-  // radius
   "bra05", "bra1", "bra15", "bra2", "bra4", "bra8", "bra16", "brmax",
-  // misc useful
   "contain", "cover", "zi9", "zi99", "zi999", "poev", "nopoev",
 ]);
 
-// also make all spacing, gap, size, dvh, font-size, line-height, tracking, border, reset responsive
 for (const [name] of [...marginRules, ...paddingRules, ...gapRules, ...sizeRules, ...widthPercentRules, ...dvhRules, ...fzRules, ...lhRules, ...trackingRules, ...borderRules, ...colorRules, ...fontRules, ...resetRules]) {
   responsiveNames.add(name);
 }
@@ -419,7 +391,6 @@ for (const [bp, px] of Object.entries(breakpoints)) {
 }
 
 function minify(source) {
-  // Safe minification for this generated, declaration-only stylesheet.
   return source
     .replace(/\/\*[\s\S]*?\*\//g, "")
     .replace(/\s+/g, " ")
