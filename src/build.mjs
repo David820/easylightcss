@@ -270,6 +270,9 @@ for (let i = 1; i <= 8; i++) {
   trackingRules.push([`ls${i}`, `letter-spacing: ${i}px`]);
   trackingRules.push([`ws${i}`, `word-spacing: ${i}px`]);
 }
+for (let i = 1; i <= 8; i++) {
+  trackingRules.push([`ls-${i}`, `letter-spacing: -${i}px`]);
+}
 
 const borderRules = [];
 for (const n of ["1", "2", "3", "4"]) {
@@ -311,6 +314,7 @@ const fontRules = fonts.map(([className, name]) => [className, `font-family: var
 // Resets are emitted last so they win at equal specificity over any value-setting utility.
 const resetRules = [
   ["nott", "text-transform: none"],
+  ["nols", "letter-spacing: normal"],
   ["noasra", "aspect-ratio: unset"],
   ["nogp", "gap: unset"],
   ["noma", "margin: unset"],

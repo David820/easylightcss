@@ -1893,6 +1893,30 @@
 .ws8 {
   word-spacing: 8px;
 }
+.ls-1 {
+  letter-spacing: -1px;
+}
+.ls-2 {
+  letter-spacing: -2px;
+}
+.ls-3 {
+  letter-spacing: -3px;
+}
+.ls-4 {
+  letter-spacing: -4px;
+}
+.ls-5 {
+  letter-spacing: -5px;
+}
+.ls-6 {
+  letter-spacing: -6px;
+}
+.ls-7 {
+  letter-spacing: -7px;
+}
+.ls-8 {
+  letter-spacing: -8px;
+}
 .brd1 {
   border: solid 1px var(--border-color, currentColor);
 }
@@ -2033,6 +2057,9 @@
 }
 .nott {
   text-transform: none;
+}
+.nols {
+  letter-spacing: normal;
 }
 .noasra {
   aspect-ratio: unset;
@@ -4007,6 +4034,30 @@
 .xl-ws8 {
   word-spacing: 8px;
 }
+.xl-ls-1 {
+  letter-spacing: -1px;
+}
+.xl-ls-2 {
+  letter-spacing: -2px;
+}
+.xl-ls-3 {
+  letter-spacing: -3px;
+}
+.xl-ls-4 {
+  letter-spacing: -4px;
+}
+.xl-ls-5 {
+  letter-spacing: -5px;
+}
+.xl-ls-6 {
+  letter-spacing: -6px;
+}
+.xl-ls-7 {
+  letter-spacing: -7px;
+}
+.xl-ls-8 {
+  letter-spacing: -8px;
+}
 .xl-brd1 {
   border: solid 1px var(--border-color, currentColor);
 }
@@ -4147,6 +4198,9 @@
 }
 .xl-nott {
   text-transform: none;
+}
+.xl-nols {
+  letter-spacing: normal;
 }
 .xl-noasra {
   aspect-ratio: unset;
@@ -6122,6 +6176,30 @@
 .md-ws8 {
   word-spacing: 8px;
 }
+.md-ls-1 {
+  letter-spacing: -1px;
+}
+.md-ls-2 {
+  letter-spacing: -2px;
+}
+.md-ls-3 {
+  letter-spacing: -3px;
+}
+.md-ls-4 {
+  letter-spacing: -4px;
+}
+.md-ls-5 {
+  letter-spacing: -5px;
+}
+.md-ls-6 {
+  letter-spacing: -6px;
+}
+.md-ls-7 {
+  letter-spacing: -7px;
+}
+.md-ls-8 {
+  letter-spacing: -8px;
+}
 .md-brd1 {
   border: solid 1px var(--border-color, currentColor);
 }
@@ -6262,6 +6340,9 @@
 }
 .md-nott {
   text-transform: none;
+}
+.md-nols {
+  letter-spacing: normal;
 }
 .md-noasra {
   aspect-ratio: unset;
@@ -8237,6 +8318,30 @@
 .sm-ws8 {
   word-spacing: 8px;
 }
+.sm-ls-1 {
+  letter-spacing: -1px;
+}
+.sm-ls-2 {
+  letter-spacing: -2px;
+}
+.sm-ls-3 {
+  letter-spacing: -3px;
+}
+.sm-ls-4 {
+  letter-spacing: -4px;
+}
+.sm-ls-5 {
+  letter-spacing: -5px;
+}
+.sm-ls-6 {
+  letter-spacing: -6px;
+}
+.sm-ls-7 {
+  letter-spacing: -7px;
+}
+.sm-ls-8 {
+  letter-spacing: -8px;
+}
 .sm-brd1 {
   border: solid 1px var(--border-color, currentColor);
 }
@@ -8377,6 +8482,9 @@
 }
 .sm-nott {
   text-transform: none;
+}
+.sm-nols {
+  letter-spacing: normal;
 }
 .sm-noasra {
   aspect-ratio: unset;
